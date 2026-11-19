@@ -1,0 +1,1182 @@
+{
+  "@@locale": "en",
+  "appTitle": "SMART CoMM-R",
+  "navCapture": "Capture",
+  "navCommunities": "Communities",
+  "navMyWork": "My Work",
+  "navSchedule": "My Schedule",
+  "navSettings": "Settings",
+  "projectNone": "No project selected",
+  "projectSwitchTitle": "Choose your project",
+  "projectEmpty": "Your projects appear here after your first sign-in.",
+  "syncStatusOk": "All data sent",
+  "syncStatusPending": "{count} waiting to send",
+  "@syncStatusPending": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "statusDraft": "Draft",
+  "statusPending": "Waiting to send",
+  "statusSynced": "Sent",
+  "statusInReview": "Sent — being reviewed",
+  "statusNeedsAttention": "Needs a fix",
+  "statusApproved": "Approved",
+  "statusRejected": "Not approved",
+  "statusSuperseded": "Replaced",
+  "actionNext": "Next",
+  "actionBack": "Back",
+  "actionSubmit": "Send",
+  "actionSave": "Save",
+  "actionContinue": "Continue",
+  "actionCancel": "Cancel",
+  "actionRetry": "Try again",
+  "actionAdd": "Add",
+  "actionDone": "Done",
+  "wizardStepOf": "Step {current} of {total}",
+  "@wizardStepOf": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "captureQueued": "Saved. It will send when you have signal.",
+  "captureMissingCount": "{count, plural, =1{1 answer is still needed} other{{count} answers are still needed}}",
+  "@captureMissingCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "confirmExitTitle": "Leave this form?",
+  "confirmExitBody": "Your answers are saved. You can continue later.",
+  "confirmExitStay": "Keep working",
+  "confirmExitLeave": "Leave",
+  "toolCommunityMapping": "Community Mapping",
+  "toolStakeholders": "Stakeholder Mapping",
+  "toolResources": "Community Resources",
+  "toolTransitionRoadmapActivity": "Transition Plan",
+  "toolActionPlanActivity": "Action Plan",
+  "toolNeedsAssessment": "Needs Assessment",
+  "toolPrioritization": "Needs Prioritization",
+  "toolProblemTree": "Problem Tree",
+  "toolProblemAnalysis": "Problem Analysis",
+  "toolScreening": "Screening",
+  "toolSupervisionVisit": "Supervision Visit",
+  "toolAttendance": "Attendance",
+  "toolTracker": "Action Tracker",
+  "toolTally": "House-to-House Tally",
+  "toolNonCompliance": "Revisit Tracking",
+  "toolDayPlan": "DIP",
+  "toolWeeklyReport": "Weekly Report",
+  "toolMonthlyReport": "Monthly Report",
+  "toolActivityReport": "Activity Report",
+  "toolPaymentSheet": "Payment Sheet",
+  "paymentPrefillTitle": "From this activity's attendance",
+  "paymentPrefillBody": "Copy the people on the attendance you captured for this activity. Bank details and amounts stay blank.",
+  "paymentPrefillAction": "Add {count} from attendance",
+  "@paymentPrefillAction": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "paymentPrefillNoAttendance": "No attendance captured on this device for this activity yet. Type the payees, or capture the attendance first.",
+  "paymentPrefillPickActivity": "Choose the activity first.",
+  "paymentPrefillDone": "Payees copied from the attendance.",
+  "paymentAccountLength": "A NUBAN account number is exactly 10 digits.",
+  "paymentAmountRequired": "Enter the amount paid, as whole naira.",
+  "paymentPayeeNameRequired": "Enter the payee's full name.",
+  "paymentNoPayees": "Add at least one payee before sending the payment sheet.",
+  "supervisorBadge": "Supervisor",
+  "supervisorOnlyTitle": "For supervisors",
+  "supervisorOnlyBody": "A supervisor screens mobilizers with this tool. Ask your supervisor to complete it on their handset.",
+  "treeTitle": "Problem tree",
+  "treeLauncherBody": "See the effects, the core problem and its causes as one picture.",
+  "treeLauncherAction": "See the problem tree",
+  "treeEffects": "What this leads to",
+  "treeCoreProblem": "Core problem",
+  "treeCauses": "What causes it",
+  "treeNoEffects": "No effects added yet",
+  "treeNoCauses": "No causes added yet",
+  "treeNoCoreProblem": "Not written yet",
+  "treeSuggestFromPriority": "This community's top priority need",
+  "treeSuggestFromTree": "From this community's problem tree",
+  "validationMinimumAge": "The person must be {age} or older",
+  "@validationMinimumAge": {
+    "placeholders": {
+      "age": {
+        "type": "int"
+      }
+    }
+  },
+  "filterAll": "All",
+  "sectionMobilization": "Mobilization",
+  "sectionMonitoring": "Monitoring",
+  "sectionReporting": "Reporting",
+  "campaignGateTitle": "No campaign plan yet",
+  "campaignGateBody": "Tally and non-compliance forms appear once your team has an approved plan day. Check My Schedule to see what is planned.",
+  "tallyStartFirst": "Start the first household",
+  "tallyNextHousehold": "Next household",
+  "tallyHouseholdN": "Household {n}",
+  "@tallyHouseholdN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tallyPosition": "{position} of {total}",
+  "@tallyPosition": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "tallyUnder5": "Children under 5",
+  "tallyImmunized": "Children immunized",
+  "tallyTotalHouses": "Houses",
+  "tallyTotalUnder5": "Under 5",
+  "tallyTotalImmunized": "Immunized",
+  "campaignFromPlan": "From the approved plan",
+  "campaignWard": "Ward",
+  "campaignSettlement": "Settlement",
+  "campaignTeam": "Team",
+  "revisitDue": "Revisit due today or tomorrow",
+  "revisitOverdue": "Revisit window has passed",
+  "vialsAccounted": "Accounted for",
+  "vialsRemaining": "{count} of {received} still unaccounted",
+  "@vialsRemaining": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "received": {
+        "type": "int"
+      }
+    }
+  },
+  "vialsBalanced": "All {received} vials accounted for",
+  "@vialsBalanced": {
+    "placeholders": {
+      "received": {
+        "type": "int"
+      }
+    }
+  },
+  "vialsOver": "{count} more than were received",
+  "@vialsOver": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "formNotSyncedTitle": "Not on this device yet",
+  "formNotSyncedBody": "This form arrives with the next sync. Nothing is lost — open it again once the app has synced.",
+  "comingSoonTitle": "Coming soon",
+  "comingSoonBody": "This tool arrives in build phase {phase}.",
+  "@comingSoonBody": {
+    "placeholders": {
+      "phase": {
+        "type": "int"
+      }
+    }
+  },
+  "emptyCommunities": "Communities you map will appear here.",
+  "emptyMyWork": "Forms you save or send will appear here.",
+  "emptySchedule": "Your days appear here once the plan is approved.",
+  "fieldChoose": "Tap to choose",
+  "fieldRangeFrom": "From",
+  "fieldRangeTo": "To",
+  "fieldPickMonth": "Tap to choose a month",
+  "monthPickerPreviousYear": "Previous year",
+  "monthPickerNextYear": "Next year",
+  "fieldTimelineEndBeforeStart": "The end month cannot be before the start month.",
+  "fieldRangeEndBeforeStart": "The end date cannot be before the start date.",
+  "fieldPickWeek": "Tap to choose a week",
+  "weekLabel": "Week {week} · {range}",
+  "@weekLabel": {
+    "placeholders": {
+      "week": {
+        "type": "int"
+      },
+      "range": {
+        "type": "String"
+      }
+    }
+  },
+  "weekPickerPreviousWeek": "Previous week",
+  "weekPickerNextWeek": "Next week",
+  "weekPickerThisWeek": "This week",
+  "weekPickerChoose": "Choose this week",
+  "reportPlanRowsTitle": "From this community's plan",
+  "reportPlanPickCommunityFirst": "Choose the community first, then pick the activity you are reporting on.",
+  "reportPlanNoRows": "No planned activities for this community yet. Describe the activity below.",
+  "reportPlanRowChosen": "Reporting on this activity",
+  "fieldPickDate": "Pick a date",
+  "pickerSearchHint": "Search",
+  "pickerNoMatches": "Nothing matches your search",
+  "geoState": "State",
+  "geoLga": "LGA",
+  "geoWard": "Ward",
+  "geoSettlement": "Settlement",
+  "serverSetupTitle": "Connect to your organization",
+  "serverSetupBody": "Type the web address your organization gave you.",
+  "serverSetupInvalid": "That address does not look right. Check it and try again.",
+  "serverSetupInsecure": "This address is not encrypted. Anything this phone sends could be read on the way. Use https:// unless someone has asked you to test.",
+  "@serverSetupInsecure": {
+    "description": "Advisory shown on the server setup screen when the typed address uses http:// rather than https://. Advisory, not an error: http is deliberately still accepted for local development against a test instance."
+  },
+  "loginTitle": "Sign in",
+  "loginEmail": "Email",
+  "loginPassword": "Password",
+  "loginSignIn": "Sign in",
+  "firstRunOfflineTitle": "First sign-in needs internet",
+  "firstRunOfflineBody": "Connect to Wi-Fi or mobile data once — at your office is fine. After that, everything works without internet.",
+  "syncGateTitle": "Getting your workspace ready",
+  "syncGateBody": "Downloading what you need to work offline. This happens only once.",
+  "syncGateSchemas": "Form templates",
+  "syncGateReference": "Places and option lists",
+  "syncGateProjects": "Your projects",
+  "syncGateCommunities": "Communities already mapped",
+  "errorOffline": "No internet connection. Your work is safe — try again when you have signal.",
+  "errorTimeout": "The connection is too slow right now. Try again.",
+  "errorInvalidCredentials": "Email or password is not correct.",
+  "errorAccountLocked": "This account is locked for now. Try again later or ask your supervisor.",
+  "errorSessionExpired": "Your sign-in has expired. Sign in again when you have internet.",
+  "errorForbidden": "This account cannot do that on this phone.",
+  "errorValidation": "The server could not accept this. Check the details and try again.",
+  "errorServer": "Something went wrong on the server. Try again later.",
+  "errorCertificate": "This phone cannot confirm the server is genuine, so it did not send anything. Ask your supervisor.",
+  "projectChangedNotice": "Your projects changed. Check the project shown here before you capture.",
+  "errorNoProjectAssigned": "You are not on any project yet. A supervisor needs to add you to one before you can sign in.",
+  "myWorkAttentionNotOnProject": "You are no longer on this project",
+  "captureNeedsProjectNoneAssigned": "You are not on any project yet. Ask your supervisor to add you to one, then sync.",
+  "validationRequired": "This answer is needed",
+  "validationPhone": "Phone number needs 11 digits, starting with 0",
+  "validationInteger": "Enter a whole number",
+  "validationNegative": "Number cannot be less than 0",
+  "validationEmail": "This email address does not look right",
+  "pinCreateTitle": "Create your PIN",
+  "pinConfirmTitle": "Enter it again",
+  "pinVerifyTitle": "Enter your PIN",
+  "pinMismatch": "The PINs don't match. Start again.",
+  "pinWrong": "Wrong PIN. Try again.",
+  "biometricPrompt": "Unlock SMART CoMM-R",
+  "biometricUnlock": "Use fingerprint",
+  "biometricOfferTitle": "Unlock with your fingerprint too?",
+  "biometricOfferAccept": "Yes, use my fingerprint",
+  "biometricOfferSkip": "No, PIN only",
+  "appLockOn": "On",
+  "appLockOff": "Off — tap to set a PIN",
+  "settingsLanguage": "Language",
+  "settingsAppLock": "App lock",
+  "settingsStorage": "Storage",
+  "settingsSync": "Data sending",
+  "settingsAbout": "About this app",
+  "languageEnglish": "English",
+  "languageHausa": "Hausa",
+  "hubStatusComplete": "Complete",
+  "hubStatusNotStarted": "Not started",
+  "hubStatusMissing": "{count, plural, =1{1 missing} other{{count} missing}}",
+  "@hubStatusMissing": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hubProgress": "{done} of {total} sections done",
+  "@hubProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewTitle": "Check your answers",
+  "reviewNotAnswered": "Not answered",
+  "reviewChange": "Change",
+  "repeatableEmpty": "Nothing added yet",
+  "repeatableAdd": "Add {label}",
+  "@repeatableAdd": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "repeatableEntry": "Entry {number}",
+  "@repeatableEntry": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "repeatableCount": "{count, plural, =0{None yet} =1{1 entry} other{{count} entries}}",
+  "@repeatableCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "repeatableDeleteTitle": "Delete this entry?",
+  "repeatableDeleteBody": "The entry and its answers are removed from this form.",
+  "actionDelete": "Delete",
+  "draftContinueStep": "Continue · {current} of {total}",
+  "@draftContinueStep": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "validationMin": "Cannot be less than {min}",
+  "@validationMin": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      }
+    }
+  },
+  "validationMax": "Cannot be more than {max}",
+  "@validationMax": {
+    "placeholders": {
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "validationMaxLength": "{count, plural, =1{Use 1 character at most} other{Use {count} characters at most}}",
+  "@validationMaxLength": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "validationAtLeast": "{count, plural, =1{Add at least 1} other{Add at least {count}}}",
+  "@validationAtLeast": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "fieldAvailableSoon": "Available soon",
+  "fieldComputed": "Worked out for you",
+  "unsupportedFormTitle": "This form needs a newer app",
+  "unsupportedFormBody": "Ask your supervisor to update SMART CoMM-R, then open this tool again.",
+  "captureNeedsProjectBody": "A community you map is filed under a project. Choose your project at the top of the Capture screen, then open this tool again.",
+  "geoFinding": "Finding your position…",
+  "geoAccuracy": "Accuracy {metres} m",
+  "@geoAccuracy": {
+    "placeholders": {
+      "metres": {
+        "type": "int"
+      }
+    }
+  },
+  "geoAccept": "Use this position",
+  "geoUseAnyway": "Use anyway",
+  "geoRetry": "Try again",
+  "geoWaitingForAccuracy": "Waiting for {metres} m accuracy — move to open sky if you can.",
+  "@geoWaitingForAccuracy": {
+    "placeholders": {
+      "metres": {
+        "type": "int"
+      }
+    }
+  },
+  "geoCaptured": "Position saved",
+  "geoDegraded": "Saved below the required accuracy",
+  "geoNoFix": "No position yet. You can carry on without it.",
+  "geoServiceOff": "Location is switched off on this phone.",
+  "geoPermissionDenied": "This app needs location permission to save a position.",
+  "geoOpenSettings": "Open settings",
+  "geoRecapture": "Take a new position",
+  "duplicateTitle": "This community may already be mapped",
+  "duplicateBody": "{settlement} in this ward is already on this device. Open it, or continue and a supervisor will check.",
+  "@duplicateBody": {
+    "placeholders": {
+      "settlement": {
+        "type": "String"
+      }
+    }
+  },
+  "duplicateOpen": "Open the existing one",
+  "duplicateContinue": "Continue anyway",
+  "communityPopulation": "About {count} people",
+  "@communityPopulation": {
+    "description": "count is already grouped with commas, e.g. 4,200",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "communityUnknownPopulation": "Population not recorded",
+  "communityDetailTitle": "Community",
+  "communityInfluencers": "Gatekeepers & influencers",
+  "communityOrganizations": "Organizations",
+  "communityStructures": "Key structures",
+  "communityToolShortcuts": "Continue with this community",
+  "communityMappedOn": "Mapped {date}",
+  "@communityMappedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "syncStatusSending": "Sending…",
+  "syncStatusOffline": "No signal — will send later",
+  "syncStatusServerSilent": "The server is not answering — trying again",
+  "syncStatusCertificate": "Cannot reach this server safely — tell your supervisor",
+  "syncStatusSignIn": "Sign in again to send",
+  "reauthTitle": "Sign in again",
+  "reauthBody": "Your sign-in has expired, so your work cannot be sent yet. Sign in with the same details you use for SMART CoMM-R.",
+  "reauthNothingLost": "Nothing has been lost. Everything you captured is still on this phone and will send once you are signed in.",
+  "syncSendNow": "Send now",
+  "syncSendNowHint": "Sends everything waiting on this phone, right now. Your captures are safe either way — nothing is deleted.",
+  "syncNothingWaiting": "Nothing is waiting to be sent",
+  "syncSendNowWaiting": "{count} waiting to be sent",
+  "@syncSendNowWaiting": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "myWorkDeleteTitle": "Delete this from the phone?",
+  "myWorkDeleteBody": "This record and anything saved with it are removed from this phone for good. Work already sent to the server is not affected.",
+  "myWorkDeleteRecord": "Delete from this phone",
+  "communitiesRefreshHint": "Pull down to get the list again from the server.",
+  "myWorkDeleted": "Removed from this phone",
+  "myWorkDeleteFailed": "That record could not be removed",
+  "communityDelete": "Remove from this phone",
+  "syncStatusRecordsRefused": "Some records need a fix",
+  "syncStatusServerProblem": "Server busy — will try again",
+  "syncStatusNeedsAttention": "{count, plural, =1{1 needs a fix} other{{count} need a fix}}",
+  "@syncStatusNeedsAttention": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "syncNow": "Send now",
+  "syncNeverSent": "Nothing sent yet",
+  "syncLastSent": "Last sent {when}",
+  "@syncLastSent": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "syncWhenJustNow": "just now",
+  "syncWhenMinutes": "{count, plural, =1{1 minute ago} other{{count} minutes ago}}",
+  "@syncWhenMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "syncWhenHours": "{count, plural, =1{1 hour ago} other{{count} hours ago}}",
+  "@syncWhenHours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "syncWhenDays": "{count, plural, =1{yesterday} other{{count} days ago}}",
+  "@syncWhenDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "syncDetailsTitle": "Sending and receiving",
+  "syncStreamSchemas": "Form templates",
+  "syncStreamReference": "Places and option lists",
+  "syncStreamInbox": "Reviews and messages",
+  "syncStreamNever": "Not received yet",
+  "syncRefetch": "Get forms and lists again",
+  "syncRefetchBody": "Ask the server for everything again. Use this only if a form or a place is missing after syncing. Needs internet, and nothing you captured is affected.",
+  "syncRefetchStarted": "Asking the server for everything again…",
+  "syncLastRun": "Last check: {pushed} sent · {pulled} received",
+  "@syncLastRun": {
+    "placeholders": {
+      "pushed": {
+        "type": "int"
+      },
+      "pulled": {
+        "type": "int"
+      }
+    }
+  },
+  "myWorkTabDrafts": "Drafts",
+  "myWorkTabPending": "Waiting",
+  "myWorkTabAttention": "Needs a fix",
+  "myWorkTabDone": "Sent",
+  "myWorkEmptyDrafts": "Forms you start but do not finish wait here.",
+  "myWorkEmptyPending": "Nothing is waiting to send.",
+  "myWorkEmptyAttention": "Nothing needs a fix. Good.",
+  "myWorkEmptyDone": "Forms you have sent will appear here.",
+  "myWorkDiscardDraft": "Discard draft",
+  "myWorkDiscardTitle": "Discard this draft?",
+  "myWorkDiscardBody": "The answers saved in this form are deleted. This cannot be undone.",
+  "myWorkSavedOn": "Saved {date}",
+  "@myWorkSavedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "myWorkFix": "Fix and send again",
+  "myWorkContinueFix": "Continue your fix",
+  "myWorkAttentionFromReviewer": "Your supervisor asked for a change",
+  "myWorkAttentionFromServer": "This form could not be accepted",
+  "myWorkAttentionNotSent": "This could not be sent",
+  "myWorkNoteFromReviewer": "What your supervisor wrote",
+  "myWorkNoteFromServer": "What the server reported",
+  "myWorkDetails": "Details",
+  "settingsDiagnostics": "Sync log",
+  "diagnosticsTitle": "Sync log",
+  "diagnosticsBody": "A short technical record of sending and receiving, for your supervisor. It holds no names, answers or locations.",
+  "diagnosticsEmpty": "Nothing recorded yet.",
+  "diagnosticsSend": "Send to your organization",
+  "diagnosticsSent": "Sent to your organization.",
+  "diagnosticsUnsupported": "Kept on this phone. Your organization's server cannot receive it yet.",
+  "diagnosticsOffline": "No signal. It will go with your next sync.",
+  "diagnosticsCopy": "Copy the log",
+  "diagnosticsCopied": "Copied.",
+  "diagnosticsClear": "Clear the log",
+  "monthJanuary": "January",
+  "monthFebruary": "February",
+  "monthMarch": "March",
+  "monthApril": "April",
+  "monthMay": "May",
+  "monthJune": "June",
+  "monthJuly": "July",
+  "monthAugust": "August",
+  "monthSeptember": "September",
+  "monthOctober": "October",
+  "monthNovember": "November",
+  "monthDecember": "December",
+  "otherSpecify": "Say which",
+  "quadrantHeading": "Their group",
+  "quadrantKeyPlayers": "Key Players",
+  "quadrantKeepSatisfied": "Keep Satisfied",
+  "quadrantKeepInformed": "Keep Informed",
+  "quadrantMonitor": "Monitor",
+  "quadrantAxes": "{influence} influence · {interest} interest",
+  "@quadrantAxes": {
+    "placeholders": {
+      "influence": {
+        "type": "String"
+      },
+      "interest": {
+        "type": "String"
+      }
+    }
+  },
+  "reasonWhyKey": "Why they are key",
+  "reasonWhyInfluential": "Why they are influential",
+  "reasonWhyInterested": "Why they are interested",
+  "reasonObservations": "What you noticed",
+  "stakeholdersTitle": "People",
+  "stakeholdersSubtitle": "People you recorded on this phone",
+  "stakeholdersEmpty": "No one recorded here yet. Add the first person.",
+  "stakeholdersEmptyFiltered": "Nobody in this group.",
+  "stakeholderAdd": "Add a person",
+  "stakeholderEdit": "Change this",
+  "stakeholderEditableHint": "This has not been sent yet, so you can still change it.",
+  "stakeholderSentHint": "This is already with your supervisor. Ask them if it needs a change.",
+  "stakeholderEditTooLate": "This has just been sent. You can no longer change it.",
+  "stakeholderFilterAll": "All {count}",
+  "@stakeholderFilterAll": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "communityStakeholders": "People ({count})",
+  "@communityStakeholders": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "wipedTitle": "This phone's data was removed",
+  "wipedBody": "Your supervisor removed SMART CoMM-R data from this phone. Anything not yet sent is gone. Speak to your supervisor before using it again.",
+  "wipedClose": "Close the app",
+  "sectorHealth": "Health",
+  "sectorWash": "Water & sanitation",
+  "sectorEducation": "Education",
+  "sectorLivelihood": "Livelihood",
+  "sectorProtection": "Protection",
+  "sectorDeficitPercent": "{percent}% gap",
+  "@sectorDeficitPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "sectorDeficitSemantics": "{sector}: {percent} percent gap",
+  "@sectorDeficitSemantics": {
+    "placeholders": {
+      "sector": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "priorityBadge": "Priority {rank}",
+  "@priorityBadge": {
+    "placeholders": {
+      "rank": {
+        "type": "int"
+      }
+    }
+  },
+  "needsDeficitExplainer": "A longer bar means more is missing. Sectors are ordered worst first.",
+  "needsNoScoresYet": "No scores yet",
+  "needsAnswerSectionsFirst": "Answer the sector sections first — the priorities are worked out from those answers.",
+  "needsConfirmPriorities": "Confirm the suggested priorities",
+  "needsConfirmPrioritiesBody": "Read the order above, then confirm it. You can change it afterwards.",
+  "needsScoresChanged": "The scores have changed",
+  "needsScoresChangedBody": "You edited the sector answers, so the suggested order was worked out again. Check it and confirm.",
+  "needsScoresConfirmed": "Priorities confirmed",
+  "needsWeightSetVersion": "Scored with weight set v{version}",
+  "@needsWeightSetVersion": {
+    "placeholders": {
+      "version": {
+        "type": "int"
+      }
+    }
+  },
+  "needsConfirmAction": "Confirm priorities",
+  "needsJustifyOverride": "Say why you changed the order",
+  "priorityRestoreSuggested": "Restore the suggested order",
+  "priorityReorderHint": "Drag to change the order",
+  "wizardItemTitle": "{label} {number}",
+  "@wizardItemTitle": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "wizardItemRemove": "Remove this one",
+  "prioritizationResultTitle": "Priority order",
+  "prioritizationResultBody": "Worked out from your three answers per need. Change an answer to change the order.",
+  "prioritizationUnnamedNeed": "Need not yet written",
+  "prioritizationScore": "Score {score}",
+  "@prioritizationScore": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "prioritizationImpact": "Impact: {level}",
+  "@prioritizationImpact": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "prioritizationActionable": "Community can act",
+  "prioritizationNotActionable": "Needs outside help",
+  "prioritizationResourcesAvailable": "Resources available",
+  "prioritizationResourcesNeeded": "Resources needed",
+  "schedulepast": "Earlier days",
+  "scheduleFilterDate": "Pick a date",
+  "scheduleShowingDate": "Showing {date}",
+  "@scheduleShowingDate": {"placeholders": {"date": {"type": "String"}}},
+  "scheduleClearDate": "Show all days",
+  "scheduleEmptyForDate": "Nothing is planned for you on this day.",
+  "scheduleHighRisk": "High risk",
+  "scheduleTeam": "Team {code}",
+  "schedulePlannedBy": "Planned by {name}",
+  "@schedulePlannedBy": {"placeholders": {"name": {"type": "String"}}},
+  "scheduleOutcomeAchieved": "Achieved",
+  "scheduleOutcomePartial": "Partially achieved",
+  "scheduleOutcomeNotAchieved": "Not achieved",
+  "scheduleOutcomeNotReported": "Not reported",
+  "scheduleOutcomeUpcoming": "Upcoming",
+  "scheduleOutcomeSending": "Sending",
+  "scheduleRecordOutcome": "Record outcome",
+  "scheduleChangeOutcome": "Change outcome",
+  "scheduleOutcomeTitle": "How did the day go?",
+  "scheduleOutcomeReason": "Reason",
+  "scheduleOutcomeReasonHelp": "Required unless the day was achieved.",
+  "scheduleOutcomeComment": "Comment (optional)",
+  "scheduleOutcomeSave": "Save outcome",
+  "scheduleOutcomeQueued": "Outcome saved. It will send when there is a connection.",
+  "scheduleOutcomeRecordedBy": "Recorded by {name}",
+  "@scheduleOutcomeRecordedBy": {"placeholders": {"name": {"type": "String"}}},
+  "scheduleOutcomeReapply": "Someone else recorded this day first. Their record is shown; save again to apply your change.",
+  "scheduleMeetingPoint": "Team meeting point",
+  "scheduleTransport": "Transport",
+  "scheduleDistance": "Distance from meeting point",
+  "scheduleTravelTime": "Estimated travel time",
+  "scheduleRoute": "Route",
+  "schedulePlace": "Place to visit",
+  "scheduleSettlementHead": "Settlement head",
+  "scheduleTargets": "Targets for the day",
+  "scheduleTargetHouseholds": "Households",
+  "scheduleTargetDoses": "Doses needed",
+  "scheduleTargetVials": "Vials given",
+  "scheduleTargetSafetyBoxes": "Safety boxes",
+  "@scheduleTeam": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "trackerUntitledActivity": "Activity without a name",
+  "trackerStatus": "Status",
+  "trackerStatusUnavailable": "Status choices arrive with the next sync.",
+  "trackerHistoryTitle": "Change history",
+  "trackerHistoryEmpty": "No changes recorded for this activity yet.",
+  "trackerHistoryOffline": "The change history is kept on the server. It appears here when the app can reach it.",
+  "trackerHistorySystem": "From the action plan",
+  "trackerHistoryOpen": "Change history",
+  "trackerNoStatus": "Not set",
+  "trackerStartDate": "Start date",
+  "trackerEndDate": "End date",
+  "toolTransitionTracker": "Transition Tracker",
+  "trackerActivityDate": "Activity date",
+  "trackerFollowUpAction": "Follow-up action",
+  "trackerTimeline": "Timeline",
+  "trackerComments": "Comments",
+  "trackerNoComment": "no comment",
+  "trackerSaveUpdate": "Save update",
+  "trackerFromThePlan": "From the plan",
+  "trackerObjective": "Objective",
+  "trackerDescription": "Description",
+  "trackerResponsible": "Responsible",
+  "trackerMov": "Means of verification",
+  "trackerFrequency": "Reporting frequency",
+  "trackerReapplyTitle": "Someone else changed this row",
+  "trackerReapplyBody": "Their change was saved first. Check the current values below, then make your change again.",
+  "trackerReapplyServerNow": "Now on the server — status: {status}, comments: {comments}",
+  "trackerEmpty": "Your activities appear here once a plan is in place for your communities.",
+  "trackerFilterCommunity": "This community",
+  "trackerShowAllCommunities": "Show all communities",
+  "trackerChooseCommunity": "Choose a community above to see its activities.",
+  "trackerCommunityLabel": "Community",
+  "trackerAllCommunities": "All communities",
+  "trackerCommunityWithCount": "{name} ({count, plural, =1{1 activity} other{{count} activities}})",
+  "@trackerCommunityWithCount": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trackerEmptyCommunity": "No activities for this community yet. They appear once its action plan is finalized and a manager syncs the tracker.",
+  "trackerEmptyMine": "No activity here names you yet. Turn off the filter to see all of them.",
+  "trackerFilterMine": "Mine",
+  "trackerFilterMineHint": "Matches your name against who is responsible. It is written by hand, so keep the filter off if you cannot find yours.",
+  "trackerWaitingToSend": "Waiting to send",
+  "trackerNeedsReapply": "Re-apply your change",
+  "trackerUnsentChange": "Your change has not been sent yet",
+  "trackerDiscardChange": "Discard my change",
+  "trackerNoTracker": "This row cannot be updated yet — it is still syncing.",
+  "trackerUpdateQueued": "Update saved. It will send when there is a connection.",
+  "trackerNothingChanged": "Nothing changed, so nothing was sent.",
+  "trackerRowsInCommunity": "{count, plural, =1{1 activity} other{{count} activities}}",
+  "@trackerReapplyServerNow": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      },
+      "comments": {
+        "type": "String"
+      }
+    }
+  },
+  "@trackerRowsInCommunity": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "repeatableProgress": "{done} of {total} done",
+  "repeatableCardDone": "Answered",
+  "supervisionNoAreaAssessed": "Mark at least one focus area Done, Not done or N/A before sending this visit.",
+  "attendanceNameRequired": "Enter this attendee's full name.",
+  "@repeatableProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "attendanceDuplicateNotice": "{name} is already on this sheet with the same phone number. Keep both only if two different people signed.",
+  "@attendanceDuplicateNotice": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "supervisionReportTitle": "Visit report",
+  "supervisionReportMissing": "This visit is no longer on the device.",
+  "supervisionCompliance": "How the visit went",
+  "supervisionDone": "Done",
+  "supervisionNotDone": "Not done",
+  "supervisionNotApplicable": "N/A",
+  "supervisionNotAssessed": "Not assessed",
+  "supervisionUnassessed": "{count, plural, =1{1 area was not assessed} other{{count} areas were not assessed}}",
+  "supervisionAreas": "Focus areas",
+  "supervisionObservations": "Observations",
+  "supervisionFollowUp": "Follow-up action",
+  "supervisionOpenFollowUps": "Follow-up actions",
+  "supervisionGeneralComments": "General comments",
+  "@supervisionUnassessed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sheetTitle": "Paper attendance sheet",
+  "sheetPhotograph": "Photograph the sheet",
+  "sheetEmptyTitle": "No photographs yet",
+  "sheetEmptyBody": "Photograph the signed paper sheet and it will be handed to a reviewer to type in.",
+  "sheetExplainer": "Someone with a bigger screen types these in. You do not need to enter the names here.",
+  "sheetQueued": "Photograph saved. It will be sent when there is a connection.",
+  "sheetStateWaiting": "Waiting to send",
+  "sheetStateHandedIn": "Handed in",
+  "sheetStateNeedsAttention": "This could not be sent",
+  "sheetSize": "{kb} KB",
+  "sheetDetails": "Details",
+  "sheetPhotographNextPage": "Photograph page {page}",
+  "@sheetPhotographNextPage": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      }
+    }
+  },
+  "sheetStartNew": "Start a new sheet",
+  "sheetPageQueued": "{count, plural, =1{Page saved. It will be sent when there is a connection.} other{Page {count} saved. It will be sent when there is a connection.}}",
+  "@sheetPageQueued": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sheetPageCount": "{count, plural, =1{1 page} other{{count} pages}}",
+  "@sheetPageCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sheetPageLabel": "Page {page}",
+  "@sheetPageLabel": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      }
+    }
+  },
+  "sheetPageMoveUp": "Move this page earlier",
+  "sheetPageMoveDown": "Move this page later",
+  "paymentSheetPaperTitle": "Paper payment sheet",
+  "paymentSheetOpenPaperPath": "Paid on a paper sheet?",
+  "paymentSheetPaperBody": "Photograph the signed payment sheet and finance will enter it.",
+  "paymentSheetPaperExplainer": "Finance types these in and checks them against the attendance. You do not need to enter the payees here.",
+  "paymentSheetNeedsActivity": "Choose the activity first, so finance knows which attendance to check this against.",
+  "paymentSheetPhotographed": "{count, plural, =1{Payment sheet photographed} other{Payment sheet photographed · {count} pages}}",
+  "@paymentSheetPhotographed": {"placeholders": {"count": {"type": "int"}}},
+  "paymentSheetPhotographedBody": "Finance will enter the payees from your photograph and check them against the attendance. There is nothing left to fill in here.",
+  "paymentSheetAddAnotherPage": "Add another page",
+  "paymentSheetCloseForm": "Close this form",
+  "paymentSheetCloseTitle": "Close this form?",
+  "paymentSheetCloseBody": "Your photograph has been kept and will be sent on its own. The answers typed here are deleted, because the photographed sheet is the record.",
+  "paymentSheetClosed": "Closed. The photographed sheet is on its way.",
+  "paymentPrefillAttendanceOnPaper": "The attendance for this activity was photographed, not typed, so its names are not on this phone. Type the payees here, or photograph this payment sheet too and finance will enter them.",
+  "sheetChooseSource": "Add a sheet",
+  "sheetFromCamera": "Take a photograph",
+  "sheetFromGallery": "Choose one already on this phone",
+  "sheetReviewTitle": "Check the sheet",
+  "sheetReviewBody": "Make sure every row is readable before sending. Pinch to zoom.",
+  "sheetReviewRotate": "Rotate",
+  "sheetReviewCrop": "Crop",
+  "sheetReviewCropDone": "Done cropping",
+  "sheetReviewCropReset": "Whole photo",
+  "sheetReviewCropHint": "Drag the corners to the edges of the sheet.",
+  "sheetReviewScannerLook": "Sharpen for reading",
+  "sheetReviewScannerLookHint": "Grey and higher contrast. Turn it off if a signature or pencil looks faint.",
+  "sheetReviewSend": "Send this sheet",
+  "sheetReviewRetake": "Take another",
+  "sheetReviewWorking": "Preparing…",
+  "sheetReviewUnreadable": "That file could not be opened as a photograph. Try another.",
+  "sheetOpenPaperPath": "Signed on paper instead?",
+  "sheetHeldCount": "{count, plural, =0{No photographs yet} =1{1 photograph held} other{{count} photographs held}}",
+  "@sheetSize": {
+    "placeholders": {
+      "kb": {
+        "type": "int"
+      }
+    }
+  },
+  "@sheetHeldCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "splashTagline": "Mobilize · Monitor · Report",
+  "splashPreparing": "Getting things ready…",
+  "sheetNeedsTitle": "Give the session a name first, then photograph the sheet.",
+  "sheetDuplicate": "You have already photographed this sheet. It is on its way.",
+  "sheetPrunedFreed": "Handed in · no longer taking space on this phone",
+  "sheetStorageFullTitle": "No room for more photographs",
+  "sheetStorageFullBody": "This phone has reached its 500 MB limit for photographs. Your forms are not affected and will still be saved and sent. Free up space in Settings → Storage.",
+  "storageNearlyFull": "Photograph storage is nearly full",
+  "storageFreeSpaceHint": "Photographs the office already has are removed on their own. You can also free space now in Settings → Storage.",
+  "storageUsedOf": "{used} MB of {total} MB used",
+  "@storageUsedOf": {
+    "placeholders": {
+      "used": {
+        "type": "String"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "storagePhotographsHeld": "{count, plural, =0{No photographs on this phone} =1{1 photograph on this phone} other{{count} photographs on this phone}}",
+  "@storagePhotographsHeld": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "storageBreakdown": "What is using it",
+  "storageRowWaiting": "Waiting to send",
+  "storageRowAttention": "Could not be sent",
+  "storageRowFreeable": "Can be freed now",
+  "storageRowAlreadyFreed": "Already freed",
+  "storageFreeSpace": "Free up space",
+  "storageFreedBody": "Freed {mb} MB.",
+  "@storageFreedBody": {
+    "placeholders": {
+      "mb": {
+        "type": "String"
+      }
+    }
+  },
+  "storageNothingToFree": "Nothing to free — everything the office has was already removed.",
+  "storageFormsSafe": "Only photographs count towards this limit. Drafts and anything waiting to be sent are never removed; sent records are cleared only once the web has approved them.",
+  "storageSending": "When photographs are sent",
+  "storageWifiOnly": "Only on Wi-Fi",
+  "storageWifiOnlyHint": "Photographs wait for Wi-Fi instead of using mobile data. Forms are always sent straight away.",
+  "storageChargingOnly": "Only while charging",
+  "storageChargingOnlyHint": "Photographs wait until the phone is plugged in.",
+  "storageWaitingForWifi": "Waiting for Wi-Fi",
+  "storageWaitingForCharger": "Waiting to be plugged in",
+  "settingsSyncBody": "What is waiting to be sent, and how fresh your places and forms are.",
+  "settingsBiometric": "Unlock with a fingerprint",
+  "settingsBiometricBody": "Use your fingerprint instead of typing the PIN.",
+  "settingsPeriodicReports": "Weekly and monthly reports",
+  "settingsPeriodicReportsBody": "Show these two report tools on the Capture screen.",
+  "tallySummary": "Summary",
+  "settingsSignOut": "Sign out",
+  "settingsSignOutBody": "Sign out of this phone. Everything on it is removed.",
+  "signOutTitle": "Sign out of this phone?",
+  "signOutBody": "Your work has all been sent, so nothing will be lost. This phone will forget your sign-in, your PIN and everything saved on it. The server address stays, so the next person only has to sign in.",
+  "signOutConfirm": "Sign out",
+  "signOutCancel": "Stay signed in",
+  "signOutBlockedTitle": "Send your work first",
+  "signOutBlockedBody": "This phone is still holding work that is nowhere else. Sending it takes a moment on a good signal. Sign out once it has gone.",
+  "signOutBlockedDrafts": "{count, plural, =1{1 draft not finished} other{{count} drafts not finished}}",
+  "@signOutBlockedDrafts": {"placeholders": {"count": {"type": "int"}}},
+  "signOutBlockedQueued": "{count, plural, =1{1 record waiting to send} other{{count} records waiting to send}}",
+  "@signOutBlockedQueued": {"placeholders": {"count": {"type": "int"}}},
+  "signOutBlockedAttention": "{count, plural, =1{1 record needs a fix} other{{count} records need a fix}}",
+  "@signOutBlockedAttention": {"placeholders": {"count": {"type": "int"}}},
+  "signOutBlockedPhotos": "{count, plural, =1{1 photograph not sent} other{{count} photographs not sent}}",
+  "@signOutBlockedPhotos": {"placeholders": {"count": {"type": "int"}}},
+  "signOutBlockedClose": "Close",
+  "sheetSendAgain": "Send again",
+  "storageRetryStranded": "Try sending these again",
+  "storageRetryDone": "{count, plural, =1{1 photograph is queued again} other{{count} photographs are queued again}}",
+  "@storageRetryDone": {"placeholders": {"count": {"type": "int"}}},
+  "aboutTagline": "Community mobilization, monitoring and reporting, offline first.",
+  "aboutVersion": "Version",
+  "aboutInstance": "Sending to",
+  "aboutInstanceNone": "No server set yet",
+  "aboutLicences": "Open-source licences",
+  "aboutLicencesBody": "This app is built on open-source software. Their licences are listed here.",
+  "pinChangeTitle": "Change your PIN",
+  "orgProfileTitle": "Your organization",
+  "orgProfileEmptyTitle": "Not received yet",
+  "orgProfileEmptyBody": "Your organization's details arrive the next time this phone syncs.",
+  "orgProfileUnnamed": "Organization",
+  "orgProfileCompliance": "{supplied} of {total} registration items supplied",
+  "@orgProfileCompliance": {
+    "placeholders": {
+      "supplied": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "orgProfileElements": "Registration items",
+  "orgProfileNotSupplied": "Not supplied yet",
+  "settingsOrgProfileBody": "Your organization's name, logo and registration progress.",
+  "navHome": "Home",
+  "navMore": "More",
+  "moreTitle": "More",
+  "moreSubtitle": "Schedule, organization and settings",
+  "moreOrganization": "Organization",
+  "homeGreetingMorning": "Good morning,",
+  "homeGreetingAfternoon": "Good afternoon,",
+  "homeGreetingEvening": "Good evening,",
+  "homeGreetingFallback": "Welcome back,",
+  "homeYou": "You",
+  "homeStartCapture": "Start a capture",
+  "homeResumeTitle": "Pick up where you left off",
+  "quadrantComputed": "Worked out from your two answers — not editable",
+  "pendingSheetsTitle": "Photographs to send",
+  "morePhotosHint": "Sheets photographed on this phone that have not reached the server",
+  "pendingSheetsSubtitle": "These sheets were photographed on this phone and the server has not received them yet. They send on their own when there is a connection; press Send now to try straight away.",
+  "pendingSheetsEmpty": "Every photographed sheet has been handed in.",
+  "pendingSheetsSendNow": "Send now",
+  "pendingSheetsSendAllNow": "Send all now",
+  "sheetNeedsPlanRow": "Pick the plan activity this sheet is for, or choose \"Unplanned activity\", then photograph it.",
+  "pendingSheetsDiscard": "Discard",
+  "pendingSheetsDiscardTitle": "Discard this sheet?",
+  "pendingSheetsDiscardBody": "The photograph is deleted from this phone and will not be sent. To send this sheet, photograph it again from the form.",
+  "pendingSheetsDiscarded": "Sheet discarded",
+  "pendingSheetsQueued": "{count, plural, =0{Nothing to send} =1{1 photograph is being sent} other{{count} photographs are being sent}}",
+  "@pendingSheetsQueued": {"placeholders": {"count": {"type": "int"}}},
+  "pendingSheetsKindAttendance": "Attendance sheet",
+  "pendingSheetsKindPayment": "Payment sheet",
+  "pendingSheetsPhotographedOn": "Photographed {date}",
+  "@pendingSheetsPhotographedOn": {"placeholders": {"date": {"type": "String"}}},
+  "pendingSheetsImageMissing": "The photograph is no longer on this phone",
+  "storageSeePhotos": "See the photographs",
+  "tallyStartFirstSite": "Record the first site",
+  "tallyNextSite": "Next site",
+  "tallySiteN": "Site {n}",
+  "@tallySiteN": {"placeholders": {"n": {"type": "int"}}},
+  "tallyTotalSites": "Sites",
+  "daySummaryTitle": "Today's tally",
+  "daySummaryEmpty": "Nothing tallied yet — start with House to house.",
+  "daySummaryHouseholds": "Households visited",
+  "daySummaryUnder5": "Children under 5",
+  "daySummaryImmunized": "Children immunized",
+  "daySummaryCoverage": "Coverage",
+  "daySummaryMarks": "Immunized outside the home (marks)",
+  "daySummaryZeroDose": "Zero-dose immunized, 0–11 / 12–59 months",
+  "daySummaryAbsent": "Children absent (to revisit)",
+  "daySummaryNoncompliant": "Non-compliant children",
+  "daySummaryRevisits": "Households to revisit: {identified} found · {resolved} resolved · {pending} pending",
+  "@daySummaryRevisits": {"placeholders": {"identified": {"type": "int"}, "resolved": {"type": "int"}, "pending": {"type": "int"}}},
+  "daySummaryVials": "{label}: {received} received · {used} used · {returned} returned · {balance} left",
+  "@daySummaryVials": {"placeholders": {"label": {"type": "String"}, "received": {"type": "int"}, "used": {"type": "int"}, "returned": {"type": "int"}, "balance": {"type": "int"}}},
+  "revisitAddHousehold": "Add revisit for household {n}",
+  "@revisitAddHousehold": {"placeholders": {"n": {"type": "int"}}},
+  "revisitMissed": "{absent} absent · {noncompliant} non-compliant",
+  "@revisitMissed": {"placeholders": {"absent": {"type": "int"}, "noncompliant": {"type": "int"}}},
+  "revisitFlagged": "Flagged on this tally, not yet revisited",
+  "revisitFlaggedNone": "No household has been flagged absent or non-compliant on this tally.",
+  "revisitAllAdded": "Every flagged household has a revisit row.",
+  "revisitFromTally": "Households flagged on your tally for this day",
+  "revisitFromTallyNone": "No household was flagged on your tally for this day.",
+  "hubSectionOptional": "Optional",
+  "activityPicturesTitle": "Activity pictures",
+  "activityPicturesHint": "Pictures of the activity itself — the meeting, the venue, the people taking part. They are sent with this report and print in its Word and PDF documents.",
+  "activityPicturesEmpty": "No pictures yet. Take one, or choose some already on this phone.",
+  "activityPicturesCount": "{count, plural, =0{No pictures} =1{1 picture} other{{count} pictures}}",
+  "@activityPicturesCount": {"placeholders": {"count": {"type": "int"}}},
+  "activityPicturesTake": "Take photo",
+  "activityPicturesChoose": "From gallery",
+  "activityPicturesCaption": "Caption",
+  "activityPicturesCaptionHint": "What is happening in this picture?",
+  "activityPicturesAddCaption": "Add a caption",
+  "activityPicturesRemove": "Remove picture",
+  "activityPicturesRemoveConfirm": "Remove this picture from the report?",
+  "activityPicturesSent": "Sent",
+  "activityPicturesWaiting": "Sends with the report",
+  "activityPicturesLimit": "A report carries at most {max} pictures.",
+  "@activityPicturesLimit": {"placeholders": {"max": {"type": "int"}}},
+  "activityPicturesDuplicate": "That picture is already in this report.",
+  "activityPicturesBudgetFull": "This phone's photo storage is full. Send what is waiting, then try again.",
+  "communityPendingReview": " (pending review)",
+  "sentRecordTitle": "Sent record",
+  "sentRecordMissing": "This record is no longer on the phone.",
+  "sentRecordReviewNote": "Reviewer's note",
+  "sentRecordNoSchema": "The form this was filled in is no longer on the phone, so the answers can't be shown. The record itself is safe on the web.",
+  "storageSentTitle": "Sent records",
+  "storageSentFinished": "Approved records that can be cleared",
+  "storageSentClear": "Clear approved records",
+  "storageSentClearTitle": "Clear approved records?",
+  "storageSentClearBody": "{count, plural, =1{1 record the web has approved will be removed from this phone.} other{{count} records the web has approved will be removed from this phone.}} They stay on the web. Anything still waiting for review, or still needed by another form, is kept.",
+  "@storageSentClearBody": {"placeholders": {"count": {"type": "int"}}},
+  "storageSentCleared": "{count, plural, =0{Nothing to clear} =1{1 record cleared} other{{count} records cleared}}",
+  "@storageSentCleared": {"placeholders": {"count": {"type": "int"}}},
+  "storageSentAuto": "Clear approved records after",
+  "storageSentAutoHint": "Only records the web has approved, and only once nothing else on the phone needs them.",
+  "storageSentDays": "{days} days",
+  "@storageSentDays": {"placeholders": {"days": {"type": "int"}}},
+  "storageSentNever": "Never"
+}

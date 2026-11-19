@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Brand colours, sampled from the master artwork in tool/brand/source/ rather than
+  copied out of a brand deck — the deck is not what ships.
+
+  These are the *identity*: they belong to the launcher icon and the splash, the two
+  surfaces the operating system draws.
+
+  `brand_navy` MUST stay byte-identical to AppColors.brandNavy in
+  lib/core/theme/app_colors.dart. The OS splash, the window background and the Flutter
+  splash are three different painters of the same colour; if they disagree, the cold
+  start visibly flashes between them.
+
+  brand_navy and brand_teal were re-pointed at the Figma library's `brand/navy` and
+  `brand/teal` in the UI revamp. brand_green has no counterpart in that collection and
+  keeps its sampled value.
+-->
+<resources>
+    <color name="brand_navy">#FF21295C</color>
+    <color name="brand_teal">#FF1C7293</color>
+    <color name="brand_green">#FF008133</color>
+</resources>

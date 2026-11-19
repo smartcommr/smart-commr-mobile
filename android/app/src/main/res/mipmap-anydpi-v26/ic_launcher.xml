@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Adaptive launcher icon. minSdk is 26, so every device this app supports gets this
+  one and the legacy PNGs are only a fallback for launchers that ignore it.
+
+  A flat navy background with the mark well inside the safe zone is chosen for the
+  fleet rather than for a design gallery: Tecno and Infinix launchers mask hard, and
+  full-bleed colour is the only composition that reads the same through a circle, a
+  squircle and a teardrop.
+-->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/brand_navy" />
+    <foreground android:drawable="@mipmap/ic_launcher_foreground" />
+    <!-- Android 13 themed icons tint this by alpha. Without it such a launcher falls
+         back to the legacy square and one app on the home screen looks wrong. -->
+    <monochrome android:drawable="@mipmap/ic_launcher_monochrome" />
+</adaptive-icon>

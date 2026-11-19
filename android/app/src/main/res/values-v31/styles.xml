@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Splash for API 31+, which took the splash away from apps and gave it to the
+  platform. The pre-31 window-background drawable is ignored here; the two are kept
+  visually identical on purpose.
+
+  Identical in light and dark: the brand has no dark variant, and a navy that
+  inverted to white on a dark handset would make the app look like two apps.
+
+  No `postSplashScreenTheme` — Flutter's embedding already swaps to NormalTheme via
+  the `io.flutter.embedding.android.NormalTheme` meta-data in the manifest, and
+  setting both is how you get two different themes racing for the first frame.
+-->
+<resources>
+    <style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowSplashScreenBackground">@color/brand_navy</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_mark</item>
+        <item name="android:windowBackground">@color/brand_navy</item>
+        <item name="android:statusBarColor">@color/brand_navy</item>
+        <item name="android:navigationBarColor">@color/brand_navy</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="NormalTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowBackground">?android:colorBackground</item>
+    </style>
+</resources>

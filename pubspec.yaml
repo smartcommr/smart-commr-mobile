@@ -1,0 +1,99 @@
+name: smart_commr
+description: >-
+  SMART CoMM-R — offline-first Android field-capture app for eHealth Africa's
+  Community Mobilization, Monitoring & Reporting framework. Built for CSO
+  field workers and supervisors working with no signal, in the sun, one-handed.
+publish_to: "none"
+version: 1.3.9+124
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+
+  # State management — one BLoC per workflow (SRD-M §4.3)
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+
+  # Dependency injection
+  get_it: ^7.7.0
+
+  # Navigation
+  go_router: ^14.2.7
+
+  # Local persistence — SQLCipher-encrypted SQLite (SAD §6.3, M-NFR-005)
+  drift: ^2.20.2
+  sqlcipher_flutter_libs: ^0.6.4
+  sqlite3: ^2.4.6
+  path_provider: ^2.1.4
+  path: ^1.9.0
+  shared_preferences: ^2.3.2
+
+  # Security — keystore-backed tokens, PIN/biometric app lock (M-SYS-002/004)
+  flutter_secure_storage: ^9.2.2
+  local_auth: ^2.3.0
+
+  # Identity — UUIDv7 client ids (SAD §7.1)
+  uuid: ^4.5.1
+  crypto: ^3.0.5 # BSD-3-Clause (Dart team) — PIN verifier + KEK derivation
+
+  # Sync engine (network layer only SyncBloc may touch — FR-M §6.2)
+  dio: ^5.7.0
+  connectivity_plus: ^6.0.5
+  workmanager: ^0.9.0
+
+  # Geotagging (M-SYS-030, SAD §9.5)
+  geolocator: ^13.0.1
+  cryptography: ^2.9.0
+  image_picker: ^1.2.3
+  # Rotate, crop and the scanner look on a captured sheet, before it is queued
+  # (phase 20). Pure Dart on purpose: the on-device document scanners all wrap a
+  # native edge detector, and the mature one wraps Google's ML Kit — a proprietary
+  # binary that would change what an organization inherits when it builds this app,
+  # and one `tool/licence_audit.py` cannot see inside. Page detection therefore runs
+  # on the server, where OpenCV is already a dependency and already audited; what
+  # stays here is the part that needs a person's eye.
+  image: ^4.9.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  # On-device durability runs (AC-M-SYS-020-A) — see tool/durability/.
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  drift_dev: ^2.20.3
+  build_runner: ^2.4.13
+
+flutter:
+  uses-material-design: true
+  generate: true # gen_l10n — English + Hausa (M-SYS-040)
+  assets:
+    - assets/seed/
+    - assets/pictograms/
+    - assets/brand/
+    # The OFL texts for the bundled fonts, shipped so the licence is available
+    # inside the app (main.dart feeds them to showLicensePage). Kept out of
+    # assets/fonts/ on purpose: declaring that directory as an asset would
+    # bundle the .ttf files a second time, on top of the `fonts:` block below.
+    - assets/licences/
+
+  # Variable fonts — one file per family, every weight on the `wght` axis.
+  # Static cuts of the same seven weights would be roughly double the size.
+  #
+  # Both are SIL OFL 1.1 and neither declares a Reserved Font Name, so they may
+  # be subset later without renaming. tool/licence_audit.py checks the OFL text
+  # is present; tool/hausa_glyph_audit.py checks each font can actually render
+  # the role it is given — see the note on JetBrains Mono there.
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter.ttf
+    - family: JetBrainsMono
+      fonts:
+        - asset: assets/fonts/JetBrainsMono.ttf

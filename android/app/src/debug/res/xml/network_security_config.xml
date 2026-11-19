@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Cleartext HTTP, for debug builds only.
+
+  `ServerConfig.normalize` deliberately accepts `http://` "for local
+  development against docker-dev" — but Android has banned cleartext by
+  default since API 28, and this app targets 36, so that intent could never
+  actually work: provisioning a handset at `http://127.0.0.1:8000` failed in
+  the socket, below anything the app could report.
+
+  **Scope widened to all cleartext on 2026-08-30, at Salim's instruction**,
+  after the narrower rule below was put to him. It previously named loopback
+  only — `127.0.0.1` for the `adb reverse` tunnel and `10.0.2.2` for the
+  emulator — and refused LAN addresses on this reasoning, which is recorded
+  because it is still true and is what is being traded away:
+
+      a phone that trusts cleartext to an arbitrary host on the network is one
+      bad DNS answer away from handing over a bearer token, and the fix for
+      testing against a colleague's machine is a tunnel, not a wider rule.
+
+  What that costs, plainly: a DEBUG handset pointed at an `http://` instance
+  sends its bearer token, and every captured answer, in the clear to whatever
+  answers that address. On a shared office network that is a real exposure, and
+  it is why this must never be copied into `src/main/`.
+
+  Why a blanket rule rather than the LAN address of the day: this Mac's address
+  moves between networks (192.168.100.4 today, 172.31.1.254 and 10.218.92.254
+  before it). A pinned IP would rot into exactly the failure this file exists to
+  prevent — a socket-level refusal with no error the app can show — and it would
+  rot silently, on somebody else's machine, weeks later.
+
+  The one containment that matters is unchanged and load-bearing: this file
+  lives in `src/debug/`, the release manifest never references it, and a release
+  build keeps the platform's strict default. `test/…` and the release build are
+  where that is enforced; do not move this file.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

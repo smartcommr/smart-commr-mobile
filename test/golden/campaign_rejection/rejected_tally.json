@@ -1,0 +1,22 @@
+{
+  "captured_from": "POST /api/v1/sync/batch against docker-dev, 2026-08-03",
+  "description": "A REP-07 tally that breaks two cross-checks, refused by the server. The device would now refuse it before it left, so this shape can only be obtained by pushing past the device — which is why it is recorded here rather than re-derived.",
+  "result": {
+    "client_uuid": "0198f900-0000-7000-8000-00000000cafe",
+    "server_id": null,
+    "status": "rejected",
+    "reason": "Immunized cannot exceed children under 5 in household 23. Vials used plus returned (9 + 3) cannot exceed vials received (6) for nOPV2.",
+    "errors": [
+      {
+        "code": "IMMUNIZED_EXCEEDS_U5",
+        "path": "households/0/children_immunized",
+        "message": "Immunized cannot exceed children under 5 in household 23."
+      },
+      {
+        "code": "VIALS_EXCEED_RECEIVED",
+        "path": "vaccine_accountability/0/vials_used",
+        "message": "Vials used plus returned (9 + 3) cannot exceed vials received (6) for nOPV2."
+      }
+    ]
+  }
+}

@@ -1,0 +1,802 @@
+source,id,english,hausa_current,hausa_reviewed,note
+app string,appTitle,SMART CoMM-R,SMART CoMM-R,,
+app string,navCapture,Capture,Tattara,,
+app string,navCommunities,Communities,Al'ummomi,,
+app string,navMyWork,My Work,Ayyukana,,
+app string,navSchedule,My Schedule,Jadawali,,
+app string,navSettings,Settings,Saituna,,
+app string,projectNone,No project selected,Ba a zaɓi aiki ba,,
+app string,projectSwitchTitle,Choose your project,Zaɓi aikinka,,
+app string,projectEmpty,Your projects appear here after your first sign-in.,Ayyukanka za su bayyana a nan bayan shigarka ta farko.,,
+app string,syncStatusOk,All data sent,An aika duk bayanai,,
+app string,syncStatusPending,{count} waiting to send,{count} na jiran aikawa,,
+app string,statusDraft,Draft,Daftari,,
+app string,statusPending,Waiting to send,Ana jiran aikawa,,
+app string,statusSynced,Sent,An aika,,175% of English — check layout
+app string,statusInReview,Sent — being reviewed,An aika — ana dubawa,,
+app string,statusNeedsAttention,Needs a fix,Na bukatar gyara,,
+app string,statusApproved,Approved,An amince,,
+app string,statusRejected,Not approved,Ba a amince ba,,
+app string,statusSuperseded,Replaced,An maye gurbinsa,,200% of English — check layout
+app string,actionNext,Next,Gaba,,
+app string,actionBack,Back,Baya,,
+app string,actionSubmit,Send,Aika,,
+app string,actionSave,Save,Ajiye,,
+app string,actionContinue,Continue,Ci gaba,,
+app string,actionCancel,Cancel,Soke,,
+app string,actionRetry,Try again,Sake gwadawa,,
+app string,actionAdd,Add,Ƙara,,
+app string,actionDone,Done,An gama,,175% of English — check layout
+app string,wizardStepOf,Step {current} of {total},Mataki na {current} cikin {total},,
+app string,captureQueued,Saved. It will send when you have signal.,An ajiye. Zai aika idan ka sami sigina.,,
+app string,captureMissingCount,"{count, plural, =1{1 answer is still needed} other{{count} answers are still needed}}","{count, plural, =1{Ana buƙatar amsa 1 har yanzu} other{Ana buƙatar amsoshi {count} har yanzu}}",,
+app string,confirmExitTitle,Leave this form?,Ka bar wannan fom?,,
+app string,confirmExitBody,Your answers are saved. You can continue later.,An ajiye amsoshinka. Za ka iya ci gaba daga baya.,,
+app string,confirmExitStay,Keep working,Ci gaba da aiki,,
+app string,confirmExitLeave,Leave,Bar shi,,
+app string,toolCommunityMapping,Community Mapping,Taswirar Al'umma,,
+app string,toolStakeholders,Stakeholder Mapping,Taswirar Masu Ruwa da Tsaki,,
+app string,toolResources,Community Resources,Albarkatun Al'umma,,
+app string,toolTransitionRoadmapActivity,Transition Plan,Shirin Mika Aiki,,
+app string,toolActionPlanActivity,Action Plan,Shirin Aiki,,
+app string,toolNeedsAssessment,Needs Assessment,Bukatun Al'umma,,
+app string,toolPrioritization,Needs Prioritization,Fifita Bukatu,,
+app string,toolProblemTree,Problem Tree,Bishiyar Matsala,,
+app string,toolProblemAnalysis,Problem Analysis,Nazarin Matsala,,
+app string,toolScreening,Screening,Tantancewa,,
+app string,toolSupervisionVisit,Supervision Visit,Ziyarar Kulawa,,
+app string,toolAttendance,Attendance,Halarta,,
+app string,toolTracker,Action Tracker,Bibiyar Aiki,,
+app string,toolTally,House-to-House Tally,Ƙidayar Gida-gida,,
+app string,toolNonCompliance,Revisit Tracking,Sake Ziyara,,
+app string,supervisorBadge,Supervisor,Sufeto,,
+app string,supervisorOnlyTitle,For supervisors,Ga sufetoci kawai,,
+app string,supervisorOnlyBody,A supervisor screens mobilizers with this tool. Ask your supervisor to complete it on their handset.,Sufeto ne yake amfani da wannan kayan aikin don tantance masu zaburarwa. Ka roƙi sufetonka ya cika shi a wayarsa.,,
+app string,treeTitle,Problem tree,Itacen matsala,,
+app string,treeLauncherBody,"See the effects, the core problem and its causes as one picture.","Duba sakamako, babbar matsala da dalilanta a hoto ɗaya.",,
+app string,treeLauncherAction,See the problem tree,Duba itacen matsala,,
+app string,treeEffects,What this leads to,Abin da wannan ke haifarwa,,
+app string,treeCoreProblem,Core problem,Babbar matsala,,
+app string,treeCauses,What causes it,Abin da ke haifar da shi,,171% of English — check layout
+app string,treeNoEffects,No effects added yet,Ba a ƙara wani sakamako ba tukuna,,165% of English — check layout
+app string,treeNoCauses,No causes added yet,Ba a ƙara wani dalili ba tukuna,,163% of English — check layout
+app string,treeNoCoreProblem,Not written yet,Ba a rubuta ba tukuna,,
+app string,treeSuggestFromPriority,This community's top priority need,Babbar buƙatar wannan al'umma,,
+app string,treeSuggestFromTree,From this community's problem tree,Daga itacen matsalar wannan al'umma,,
+app string,validationMinimumAge,The person must be {age} or older,Dole mutumin ya kai shekaru {age} ko sama da haka,,
+app string,filterAll,All,Duka,,
+app string,sectionMobilization,Mobilization,Zaburarwa,,
+app string,sectionMonitoring,Monitoring,Sa ido,,
+app string,sectionReporting,Reporting,Rahotanni,,
+app string,campaignGateTitle,No campaign plan yet,Babu shirin kamfe tukuna,,
+app string,campaignGateBody,Tally and non-compliance forms appear once your team has an approved plan day. Check My Schedule to see what is planned.,Fom na ƙididdiga da rashin bin doka za su bayyana idan ƙungiyarka na da ranar shiri da aka amince da ita. Duba Jadawali don ganin abin da aka shirya.,,
+app string,tallyStartFirst,Start the first household,Fara gida na farko,,
+app string,tallyNextHousehold,Next household,Gida na gaba,,
+app string,tallyHouseholdN,Household {n},Gida {n},,
+app string,tallyPosition,{position} of {total},{position} daga {total},,
+app string,tallyUnder5,Children under 5,Yara ƙasa da shekara 5,,
+app string,tallyImmunized,Children immunized,Yaran da aka yi wa allura,,
+app string,tallyTotalHouses,Houses,Gidaje,,
+app string,tallyTotalUnder5,Under 5,Ƙasa da 5,,
+app string,tallyTotalImmunized,Immunized,An yi allura,,
+app string,campaignFromPlan,From the approved plan,Daga shirin da aka amince da shi,,
+app string,campaignWard,Ward,Yanki,,
+app string,campaignSettlement,Settlement,Ƙauye,,
+app string,campaignTeam,Team,Ƙungiya,,175% of English — check layout
+app string,revisitDue,Revisit due today or tomorrow,Ana sa ran sake ziyara yau ko gobe,,
+app string,revisitOverdue,Revisit window has passed,Lokacin sake ziyara ya wuce,,
+app string,vialsAccounted,Accounted for,An lissafa,,
+app string,vialsRemaining,{count} of {received} still unaccounted,{count} daga {received} ba a lissafa ba tukuna,,
+app string,vialsBalanced,All {received} vials accounted for,An lissafa duk kwalaben {received},,
+app string,vialsOver,{count} more than were received,{count} fiye da abin da aka karɓa,,
+app string,formNotSyncedTitle,Not on this device yet,Bai riga ya zo wannan na'urar ba,,
+app string,formNotSyncedBody,This form arrives with the next sync. Nothing is lost — open it again once the app has synced.,Wannan fom zai zo da daidaitawa ta gaba. Ba a rasa komai ba — sake buɗe shi bayan app ɗin ya daidaita.,,
+app string,comingSoonTitle,Coming soon,Nan gaba,,
+app string,comingSoonBody,This tool arrives in build phase {phase}.,Wannan kayan aiki zai zo a mataki na {phase}.,,
+app string,emptyCommunities,Communities you map will appear here.,Al'ummomin da ka taswira za su bayyana a nan.,,
+app string,emptyMyWork,Forms you save or send will appear here.,Fom ɗin da ka ajiye ko ka aika za su bayyana a nan.,,
+app string,emptySchedule,Your team's plan appears here once approved.,Jadawalin ƙungiyarka zai bayyana a nan bayan an amince da shi.,,
+app string,fieldChoose,Tap to choose,Danna don zaɓa,,
+app string,fieldRangeFrom,From,Daga,,
+app string,fieldRangeTo,To,Zuwa,,200% of English — check layout
+app string,fieldPickMonth,Tap to choose a month,Danna don zaɓar wata,,
+app string,monthPickerPreviousYear,Previous year,Shekarar da ta gabata,,162% of English — check layout
+app string,monthPickerNextYear,Next year,Shekara mai zuwa,,178% of English — check layout
+app string,fieldTimelineEndBeforeStart,The end month cannot be before the start month.,Watan ƙarshe ba zai kasance kafin watan farawa ba.,,
+app string,fieldPickDate,Pick a date,Zaɓi rana,,
+app string,pickerSearchHint,Search,Bincika,,
+app string,pickerNoMatches,Nothing matches your search,Babu abin da ya dace da binciken,,
+app string,geoState,State,Jiha,,
+app string,geoLga,LGA,Ƙaramar hukuma,,467% of English — check layout
+app string,geoWard,Ward,Unguwa,,
+app string,geoSettlement,Settlement,Mazauni,,
+app string,serverSetupTitle,Connect to your organization,Haɗa da ƙungiyarka,,
+app string,serverSetupBody,Type the web address your organization gave you.,Rubuta adireshin yanar gizo da ƙungiyarka ta ba ka.,,
+app string,serverSetupInvalid,That address does not look right. Check it and try again.,Wannan adireshin bai yi daidai ba. Duba shi ka sake gwadawa.,,
+app string,serverSetupInsecure,This address is not encrypted. Anything this phone sends could be read on the way. Use https:// unless someone has asked you to test.,Ba a ɓoye wannan adireshin ba. Duk abin da wannan wayar ta aika ana iya karanta shi a hanya. Yi amfani da https:// sai dai idan an ce ka yi gwaji.,,
+app string,loginTitle,Sign in,Shiga,,
+app string,loginEmail,Email,Imel,,
+app string,loginPassword,Password,Kalmar sirri,,
+app string,loginSignIn,Sign in,Shiga,,
+app string,firstRunOfflineTitle,First sign-in needs internet,Shiga na farko yana buƙatar intanet,,
+app string,firstRunOfflineBody,"Connect to Wi-Fi or mobile data once — at your office is fine. After that, everything works without internet.","Haɗa da Wi-Fi ko data sau ɗaya — a ofis ya yi. Bayan haka, komai yana aiki ba tare da intanet ba.",,
+app string,syncGateTitle,Getting your workspace ready,Ana shirya wurin aikinka,,
+app string,syncGateBody,Downloading what you need to work offline. This happens only once.,Ana sauke abin da kake buƙata don yin aiki ba tare da intanet ba. Wannan yana faruwa sau ɗaya kawai.,,152% of English — check layout
+app string,syncGateSchemas,Form templates,Fom-fom,,
+app string,syncGateReference,Places and option lists,Wurare da jerin zaɓi,,
+app string,syncGateProjects,Your projects,Ayyukanka,,
+app string,syncGateCommunities,Communities already mapped,Al'ummomin da aka riga aka tsara,,
+app string,errorOffline,No internet connection. Your work is safe — try again when you have signal.,Babu intanet. Aikinka yana nan lafiya — sake gwadawa idan ka sami sigina.,,
+app string,errorTimeout,The connection is too slow right now. Try again.,Haɗin yanar gizo yana da jinkiri yanzu. Sake gwadawa.,,
+app string,errorInvalidCredentials,Email or password is not correct.,Imel ko kalmar sirri ba daidai ba ne.,,
+app string,errorAccountLocked,This account is locked for now. Try again later or ask your supervisor.,An kulle wannan asusun na ɗan lokaci. Sake gwadawa daga baya ko tambayi sufeto.,,
+app string,errorSessionExpired,Your sign-in has expired. Sign in again when you have internet.,Shigarka ta ƙare. Sake shiga idan ka sami intanet.,,
+app string,errorForbidden,This account cannot do that on this phone.,Wannan asusun ba zai iya yin haka a wannan wayar ba.,,
+app string,errorValidation,The server could not accept this. Check the details and try again.,Sabar ba ta karɓi wannan ba. Duba bayanan ka sake gwadawa.,,
+app string,errorServer,Something went wrong on the server. Try again later.,Wani abu ya faskara a sabar. Sake gwadawa daga baya.,,
+app string,errorCertificate,"This phone cannot confirm the server is genuine, so it did not send anything. Ask your supervisor.","Wannan waya ba ta iya tabbatar da sabar ta gaskiya ba, don haka ba ta aika kome ba. Tambayi sufeto.",,
+app string,projectChangedNotice,Your projects changed. Check the project shown here before you capture.,Ayyukanka sun canja. Duba aikin da aka nuna a nan kafin ka tattara.,,
+app string,errorNoProjectAssigned,You are not on any project yet. A supervisor needs to add you to one before you can sign in.,Ba ka cikin wani aiki tukuna. Sai mai kula ya sanya ka a cikin daya kafin ka iya shiga.,,
+app string,myWorkAttentionNotOnProject,You are no longer on this project,Ba ka cikin wannan aikin kuma,,
+app string,captureNeedsProjectNoneAssigned,"You are not on any project yet. Ask your supervisor to add you to one, then sync.","Ba ka cikin wani aiki tukuna. Ka nemi mai kula ya sanya ka a cikin daya, sannan ka daidaita.",,
+app string,validationRequired,This answer is needed,Ana buƙatar wannan amsa,,
+app string,validationPhone,"Phone number needs 11 digits, starting with 0","Lambar waya tana buƙatar lamba 11, ta fara da 0",,
+app string,validationInteger,Enter a whole number,Shigar da cikakkiyar lamba,,
+app string,validationNegative,Number cannot be less than 0,Lambar ba za ta iya zama ƙasa da 0 ba,,
+app string,validationEmail,This email address does not look right,Wannan adireshin imel bai yi daidai ba,,
+app string,pinCreateTitle,Create your PIN,Ƙirƙiri PIN ɗinka,,
+app string,pinConfirmTitle,Enter it again,Sake shigar da shi,,
+app string,pinVerifyTitle,Enter your PIN,Shigar da PIN ɗinka,,
+app string,pinMismatch,The PINs don't match. Start again.,PIN ɗin ba su yi daidai ba. Sake farawa.,,
+app string,pinWrong,Wrong PIN. Try again.,PIN ɗin ba daidai ba ne. Sake gwadawa.,,181% of English — check layout
+app string,biometricPrompt,Unlock SMART CoMM-R,Buɗe SMART CoMM-R,,
+app string,biometricUnlock,Use fingerprint,Yi amfani da sawun yatsa,,160% of English — check layout
+app string,biometricOfferTitle,Unlock with your fingerprint too?,Kuma a buɗe da sawun yatsanka?,,
+app string,biometricOfferAccept,"Yes, use my fingerprint","E, yi amfani da sawun yatsana",,
+app string,biometricOfferSkip,"No, PIN only","A'a, PIN kawai",,
+app string,appLockOn,On,A kunne,,350% of English — check layout
+app string,appLockOff,Off — tap to set a PIN,A kashe — danna don saita PIN,,
+app string,settingsLanguage,Language,Harshe,,
+app string,settingsAppLock,App lock,Kulle manhaja,,162% of English — check layout
+app string,settingsStorage,Storage,Ajiya,,
+app string,settingsSync,Data sending,Aika bayanai,,
+app string,settingsAbout,About this app,Game da manhajar,,
+app string,languageEnglish,English,English,,
+app string,languageHausa,Hausa,Hausa,,
+app string,hubStatusComplete,Complete,An kammala,,
+app string,hubStatusNotStarted,Not started,Bai fara ba,,
+app string,hubStatusMissing,"{count, plural, =1{1 missing} other{{count} missing}}","{count, plural, =1{1 ya rage} other{{count} sun rage}}",,
+app string,hubProgress,{done} of {total} sections done,Sashe {done} cikin {total} an gama,,
+app string,reviewTitle,Check your answers,Duba amsoshinka,,
+app string,reviewNotAnswered,Not answered,Ba a amsa ba,,
+app string,reviewChange,Change,Canza,,
+app string,repeatableEmpty,Nothing added yet,Ba a ƙara kome ba,,
+app string,repeatableAdd,Add {label},Ƙara {label},,
+app string,repeatableEntry,Entry {number},Shigarwa {number},,
+app string,repeatableCount,"{count, plural, =0{None yet} =1{1 entry} other{{count} entries}}","{count, plural, =0{Babu tukuna} =1{Shigarwa 1} other{Shigarwa {count}}}",,
+app string,repeatableDeleteTitle,Delete this entry?,Share wannan shigarwa?,,
+app string,repeatableDeleteBody,The entry and its answers are removed from this form.,Shigarwar da amsoshinta za su fita daga wannan fom.,,
+app string,actionDelete,Delete,Share,,
+app string,draftContinueStep,Continue · {current} of {total},Ci gaba · {current} cikin {total},,
+app string,validationMin,Cannot be less than {min},Ba zai iya zama ƙasa da {min} ba,,
+app string,validationMax,Cannot be more than {max},Ba zai iya wuce {max} ba,,
+app string,validationMaxLength,"{count, plural, =1{Use 1 character at most} other{Use {count} characters at most}}","{count, plural, =1{Yi amfani da harafi 1 kaɗai} other{Yi amfani da haruffa {count} mafi yawa}}",,
+app string,validationAtLeast,"{count, plural, =1{Add at least 1} other{Add at least {count}}}","{count, plural, =1{Ƙara aƙalla 1} other{Ƙara aƙalla {count}}}",,
+app string,fieldAvailableSoon,Available soon,Zai samu nan gaba,,
+app string,fieldComputed,Worked out for you,An lissafa muku,,
+app string,unsupportedFormTitle,This form needs a newer app,Wannan fom yana buƙatar sabuwar manhaja,,
+app string,unsupportedFormBody,"Ask your supervisor to update SMART CoMM-R, then open this tool again.","Ka roƙi mai kula da kai ya sabunta SMART CoMM-R, sannan ka sake buɗe wannan kayan aiki.",,
+app string,captureNeedsProjectBody,"A community you map is filed under a project. Choose your project at the top of the Capture screen, then open this tool again.","Al'ummar da ka tsara ana ajiye ta ƙarƙashin aiki. Zaɓi aikinka a saman shafin Tattara, sannan ka sake buɗe wannan kayan aikin.",,
+app string,geoFinding,Finding your position…,Ana neman wurin da kake…,,
+app string,geoAccuracy,Accuracy {metres} m,Daidaito {metres} m,,
+app string,geoAccept,Use this position,Yi amfani da wannan wurin,,
+app string,geoUseAnyway,Use anyway,Yi amfani da shi duk da haka,,280% of English — check layout
+app string,geoRetry,Try again,Sake gwadawa,,
+app string,geoWaitingForAccuracy,Waiting for {metres} m accuracy — move to open sky if you can.,Ana jiran daidaito na {metres} m — je wuri mai buɗaɗɗen sama idan za ka iya.,,
+app string,geoCaptured,Position saved,An ajiye wurin,,
+app string,geoDegraded,Saved below the required accuracy,An ajiye ƙasa da daidaiton da ake buƙata,,
+app string,geoNoFix,No position yet. You can carry on without it.,Babu wuri tukuna. Za ka iya ci gaba ba tare da shi ba.,,
+app string,geoServiceOff,Location is switched off on this phone.,An kashe wurin a wannan wayar.,,
+app string,geoPermissionDenied,This app needs location permission to save a position.,Wannan manhaja tana buƙatar izinin wuri don ajiye wuri.,,
+app string,geoOpenSettings,Open settings,Buɗe saitunan,,
+app string,geoRecapture,Take a new position,Ɗauki sabon wuri,,
+app string,duplicateTitle,This community may already be mapped,Wataƙila an riga an tsara wannan al'umma,,
+app string,duplicateBody,"{settlement} in this ward is already on this device. Open it, or continue and a supervisor will check.","{settlement} a wannan unguwa yana nan riga a wannan wayar. Buɗe shi, ko ka ci gaba kuma mai kula zai duba.",,
+app string,duplicateOpen,Open the existing one,Buɗe wanda yake nan,,
+app string,duplicateContinue,Continue anyway,Ci gaba duk da haka,,
+app string,communityPopulation,About {count} people,Kimanin mutane {count},,
+app string,communityUnknownPopulation,Population not recorded,Ba a rubuta yawan jama'a ba,,
+app string,communityDetailTitle,Community,Al'umma,,
+app string,communityInfluencers,Gatekeepers & influencers,Masu tasiri da masu tsaron ƙofa,,
+app string,communityOrganizations,Organizations,Ƙungiyoyi,,
+app string,communityStructures,Key structures,Muhimman gine-gine,,
+app string,communityToolShortcuts,Continue with this community,Ci gaba da wannan al'umma,,
+app string,communityMappedOn,Mapped {date},An tsara {date},,
+app string,syncStatusSending,Sending…,Ana aikawa…,,
+app string,syncStatusOffline,No signal — will send later,Babu sigina — za a aika daga baya,,
+app string,syncStatusServerSilent,The server is not answering — trying again,Sabar ba ta amsa ba — ana sake gwadawa,,
+app string,syncStatusCertificate,Cannot reach this server safely — tell your supervisor,Ba a iya isa sabar cikin aminci ba — gaya wa sufeto,,
+app string,syncStatusSignIn,Sign in again to send,Sake shiga don aikawa,,
+app string,reauthTitle,Sign in again,Sake shiga,,
+app string,reauthBody,"Your sign-in has expired, so your work cannot be sent yet. Sign in with the same details you use for SMART CoMM-R.","Shigarka ta ƙare, don haka ba a iya aika aikinka ba tukuna. Ka shiga da bayanan da kake amfani da su na SMART CoMM-R.",,
+app string,reauthNothingLost,Nothing has been lost. Everything you captured is still on this phone and will send once you are signed in.,"Ba a rasa komai ba. Duk abin da ka tattara yana nan a wayar, kuma za a aika shi bayan ka shiga.",,
+app string,syncSendNow,Send now,Aika yanzu,,
+app string,syncSendNowHint,"Sends everything waiting on this phone, right now. Your captures are safe either way — nothing is deleted.","Yana aika duk abin da ke jira a wannan wayar, yanzu. Bayananka na nan lafiya ko ta yaya — ba a share komai.",,
+app string,syncNothingWaiting,Nothing is waiting to be sent,Babu abin da ke jiran aikawa,,
+app string,syncSendNowWaiting,{count} waiting to be sent,{count} na jiran aikawa,,
+app string,myWorkDeleteTitle,Delete this from the phone?,A share wannan daga wayar?,,
+app string,myWorkDeleteBody,This record and anything saved with it are removed from this phone for good. Work already sent to the server is not affected.,Za a share wannan bayanin da duk abin da aka ajiye da shi daga wannan wayar gaba daya. Abin da aka riga aka aika zuwa uwar garke ba zai shafu ba.,,
+app string,myWorkDeleteRecord,Delete from this phone,Share daga wannan wayar,,
+app string,communitiesRefreshHint,Pull down to get the list again from the server.,Ja kasa domin sake samun jerin daga uwar garke.,,
+app string,myWorkDeleted,Removed from this phone,An cire daga wannan wayar,,
+app string,myWorkDeleteFailed,That record could not be removed,Ba a iya cire wannan bayanin ba,,
+app string,communityDelete,Remove from this phone,Cire daga wannan wayar,,
+app string,syncStatusRecordsRefused,Some records need a fix,Wasu bayanai na bukatar gyara,,
+app string,syncStatusServerProblem,Server busy — will try again,Sabar tana aiki — za a sake gwadawa,,
+app string,syncStatusNeedsAttention,"{count, plural, =1{1 needs a fix} other{{count} need a fix}}","{count, plural, =1{1 na bukatar gyara} other{{count} na bukatar gyara}}",,
+app string,syncNow,Send now,Aika yanzu,,
+app string,syncNeverSent,Nothing sent yet,Ba a aika kome tukuna,,
+app string,syncLastSent,Last sent {when},An aika ƙarshe {when},,
+app string,syncWhenJustNow,just now,yanzu-yanzu,,
+app string,syncWhenMinutes,"{count, plural, =1{1 minute ago} other{{count} minutes ago}}","{count, plural, =1{minti 1 da ya wuce} other{minti {count} da suka wuce}}",,
+app string,syncWhenHours,"{count, plural, =1{1 hour ago} other{{count} hours ago}}","{count, plural, =1{awa 1 da ya wuce} other{awanni {count} da suka wuce}}",,
+app string,syncWhenDays,"{count, plural, =1{yesterday} other{{count} days ago}}","{count, plural, =1{jiya} other{kwanaki {count} da suka wuce}}",,
+app string,syncDetailsTitle,Sending and receiving,Aikawa da karɓa,,
+app string,syncStreamSchemas,Form templates,Samfuran fom,,
+app string,syncStreamReference,Places and option lists,Wurare da jerin zaɓuɓɓuka,,
+app string,syncStreamInbox,Reviews and messages,Dubawa da saƙonni,,
+app string,syncStreamNever,Not received yet,Ba a karɓa tukuna,,
+app string,syncRefetch,Get forms and lists again,Sake karɓar fom da jerin sunaye,,
+app string,syncRefetchBody,"Ask the server for everything again. Use this only if a form or a place is missing after syncing. Needs internet, and nothing you captured is affected.","Nemi sabar ta sake aika komai. Yi amfani da wannan kawai idan fom ko wuri ya ɓace bayan aikawa. Yana buƙatar intanet, kuma ba zai shafi abin da ka tattara ba.",,
+app string,syncRefetchStarted,Asking the server for everything again…,Ana neman sabar ta sake aika komai…,,
+app string,syncLastRun,Last check: {pushed} sent · {pulled} received,Dubawa ta ƙarshe: an aika {pushed} · an karɓa {pulled},,
+app string,myWorkTabDrafts,Drafts,Daftari,,
+app string,myWorkTabPending,Waiting,Ana jira,,
+app string,myWorkTabAttention,Needs a fix,Na bukatar gyara,,
+app string,myWorkTabDone,Sent,An aika,,175% of English — check layout
+app string,myWorkEmptyDrafts,Forms you start but do not finish wait here.,Fom ɗin da ka fara amma ba ka gama ba za su jira a nan.,,
+app string,myWorkEmptyPending,Nothing is waiting to send.,Babu abin da ke jiran aikawa.,,
+app string,myWorkEmptyAttention,Nothing needs a fix. Good.,Babu abin da ke bukatar gyara. Yayi kyau.,,158% of English — check layout
+app string,myWorkEmptyDone,Forms you have sent will appear here.,Fom ɗin da ka aika za su bayyana a nan.,,
+app string,myWorkDiscardDraft,Discard draft,Jefar da fom ɗin,,
+app string,myWorkDiscardTitle,Discard this draft?,A jefar da wannan fom ɗin?,,
+app string,myWorkDiscardBody,The answers saved in this form are deleted. This cannot be undone.,Za a goge amsoshin da aka adana a wannan fom ɗin. Ba za a iya dawo da su ba.,,
+app string,myWorkSavedOn,Saved {date},An ajiye {date},,
+app string,myWorkFix,Fix and send again,Gyara ka sake aikawa,,
+app string,myWorkContinueFix,Continue your fix,Ci gaba da gyaranka,,
+app string,myWorkAttentionFromReviewer,Your supervisor asked for a change,Mai kula da kai ya nemi canji,,
+app string,myWorkAttentionFromServer,This form could not be accepted,Ba a karɓi wannan fom ba,,
+app string,myWorkAttentionNotSent,This could not be sent,Ba a iya aika wannan ba,,
+app string,myWorkNoteFromReviewer,What your supervisor wrote,Abin da mai kula da kai ya rubuta,,
+app string,myWorkNoteFromServer,What the server reported,Abin da sabar ta ce,,
+app string,myWorkDetails,Details,Bayani,,
+app string,settingsDiagnostics,Sync log,Bayanan aikawa,,175% of English — check layout
+app string,diagnosticsTitle,Sync log,Bayanan aikawa,,175% of English — check layout
+app string,diagnosticsBody,"A short technical record of sending and receiving, for your supervisor. It holds no names, answers or locations.","Ɗan taƙaitaccen rikodin aikawa da karɓa, domin mai kula da kai. Babu sunaye, amsoshi ko wurare a cikinsa.",,
+app string,diagnosticsEmpty,Nothing recorded yet.,Ba a rubuta kome tukuna.,,
+app string,diagnosticsSend,Send to your organization,Aika zuwa ƙungiyarka,,
+app string,diagnosticsSent,Sent to your organization.,An aika zuwa ƙungiyarka.,,
+app string,diagnosticsUnsupported,Kept on this phone. Your organization's server cannot receive it yet.,An ajiye a wannan waya. Sabar ƙungiyarka ba za ta iya karɓa tukuna.,,
+app string,diagnosticsOffline,No signal. It will go with your next sync.,Babu sigina. Zai tafi tare da aikawa ta gaba.,,
+app string,diagnosticsCopy,Copy the log,Kwafi bayanan,,
+app string,diagnosticsCopied,Copied.,An kwafa.,,
+app string,diagnosticsClear,Clear the log,Share bayanan,,
+app string,monthJanuary,January,Janairu,,
+app string,monthFebruary,February,Faburairu,,
+app string,monthMarch,March,Maris,,
+app string,monthApril,April,Afrilu,,
+app string,monthMay,May,Mayu,,
+app string,monthJune,June,Yuni,,
+app string,monthJuly,July,Yuli,,
+app string,monthAugust,August,Agusta,,
+app string,monthSeptember,September,Satumba,,
+app string,monthOctober,October,Oktoba,,
+app string,monthNovember,November,Nuwamba,,
+app string,monthDecember,December,Disamba,,
+app string,otherSpecify,Say which,Ka faɗi wanne,,
+app string,quadrantHeading,Their group,Rukuninsu,,
+app string,quadrantKeyPlayers,Key Players,Manyan Jagorori,,
+app string,quadrantKeepSatisfied,Keep Satisfied,A Gamsar da Su,,
+app string,quadrantKeepInformed,Keep Informed,A Sanar da Su,,
+app string,quadrantMonitor,Monitor,A Lura da Su,,171% of English — check layout
+app string,quadrantAxes,{influence} influence · {interest} interest,Tasiri: {influence} · Sha'awa: {interest},,
+app string,reasonWhyKey,Why they are key,Dalilin da ya sa suke da muhimmanci,,219% of English — check layout
+app string,reasonWhyInfluential,Why they are influential,Dalilin da ya sa suke da tasiri,,
+app string,reasonWhyInterested,Why they are interested,Dalilin da ya sa suke da sha'awa,,
+app string,reasonObservations,What you noticed,Abin da ka lura da shi,,
+app string,stakeholdersTitle,People,Mutane,,
+app string,stakeholdersSubtitle,People you recorded on this phone,Mutanen da ka rubuta a wannan waya,,
+app string,stakeholdersEmpty,No one recorded here yet. Add the first person.,Ba a rubuta kowa ba tukuna. Ƙara mutum na farko.,,
+app string,stakeholdersEmptyFiltered,Nobody in this group.,Babu kowa a wannan rukuni.,,
+app string,stakeholderAdd,Add a person,Ƙara mutum,,
+app string,stakeholderEdit,Change this,Canza wannan,,
+app string,stakeholderEditableHint,"This has not been sent yet, so you can still change it.","Ba a aika wannan ba tukuna, don haka za ka iya canza shi.",,
+app string,stakeholderSentHint,This is already with your supervisor. Ask them if it needs a change.,Wannan yana hannun mai kula da kai. Ka tambaye shi idan yana buƙatar canji.,,
+app string,stakeholderEditTooLate,This has just been sent. You can no longer change it.,An aika wannan yanzu. Ba za ka iya canza shi ba.,,
+app string,stakeholderFilterAll,All {count},Duka {count},,
+app string,communityStakeholders,People ({count}),Mutane ({count}),,
+app string,wipedTitle,This phone's data was removed,An cire bayanan wannan waya,,
+app string,wipedBody,Your supervisor removed SMART CoMM-R data from this phone. Anything not yet sent is gone. Speak to your supervisor before using it again.,Mai kula da kai ya cire bayanan SMART CoMM-R daga wannan waya. Duk abin da ba a aika ba ya tafi. Ka yi magana da mai kula da kai kafin ka sake amfani da ita.,,
+app string,wipedClose,Close the app,Rufe manhajar,,
+app string,sectorHealth,Health,Lafiya,,
+app string,sectorWash,Water & sanitation,Ruwa da tsafta,,
+app string,sectorEducation,Education,Ilimi,,
+app string,sectorLivelihood,Livelihood,Sana’a,,
+app string,sectorProtection,Protection,Kariya,,
+app string,sectorDeficitPercent,{percent}% gap,{percent}% rata,,
+app string,sectorDeficitSemantics,{sector}: {percent} percent gap,{sector}: rata kashi {percent},,
+app string,priorityBadge,Priority {rank},Fifiko {rank},,
+app string,needsDeficitExplainer,A longer bar means more is missing. Sectors are ordered worst first.,Doguwar layi na nufin akwai ƙarin rashi. An jera bangarori daga mafi muni.,,
+app string,needsNoScoresYet,No scores yet,Babu maki tukuna,,
+app string,needsAnswerSectionsFirst,Answer the sector sections first — the priorities are worked out from those answers.,Ka fara amsa sassan bangarori — ana lissafa fifiko daga waɗannan amsoshi.,,
+app string,needsConfirmPriorities,Confirm the suggested priorities,Tabbatar da fifikon da aka ba da shawara,,
+app string,needsConfirmPrioritiesBody,"Read the order above, then confirm it. You can change it afterwards.","Karanta jerin da ke sama, sannan ka tabbatar. Za ka iya canza shi daga baya.",,
+app string,needsScoresChanged,The scores have changed,Makin sun canza,,
+app string,needsScoresChangedBody,"You edited the sector answers, so the suggested order was worked out again. Check it and confirm.","Ka gyara amsoshin bangarori, saboda haka an sake lissafa jerin. Duba shi ka tabbatar.",,
+app string,needsScoresConfirmed,Priorities confirmed,An tabbatar da fifiko,,
+app string,needsWeightSetVersion,Scored with weight set v{version},An yi maki da saitin nauyi v{version},,
+app string,needsConfirmAction,Confirm priorities,Tabbatar da fifiko,,
+app string,needsJustifyOverride,Say why you changed the order,Bayyana dalilin canza jerin,,
+app string,priorityRestoreSuggested,Restore the suggested order,Mayar da jerin da aka ba da shawara,,
+app string,priorityReorderHint,Drag to change the order,Ja don canza jerin,,
+app string,wizardItemTitle,{label} {number},{label} {number},,same as English — check
+app string,wizardItemRemove,Remove this one,Cire wannan,,
+app string,prioritizationResultTitle,Priority order,Jerin fifiko,,
+app string,prioritizationResultBody,Worked out from your three answers per need. Change an answer to change the order.,An lissafa daga amsoshinka uku ga kowace bukata. Canza amsa don canza jerin.,,
+app string,prioritizationUnnamedNeed,Need not yet written,Ba a rubuta bukata ba,,
+app string,prioritizationScore,Score {score},Maki {score},,
+app string,prioritizationImpact,Impact: {level},Tasiri: {level},,
+app string,prioritizationActionable,Community can act,Al’umma na iya aiki,,
+app string,prioritizationNotActionable,Needs outside help,Na buƙatar taimako daga waje,,156% of English — check layout
+app string,prioritizationResourcesAvailable,Resources available,Akwai kayan aiki,,
+app string,prioritizationResourcesNeeded,Resources needed,Ana buƙatar kayan aiki,,
+app string,schedulepast,Earlier days,Kwanakin baya,,
+app string,scheduleHighRisk,High risk,Babban haɗari,,
+app string,scheduleTeam,Team {code},Ƙungiya {code},,
+app string,scheduleMeetingPoint,Team meeting point,Wurin taron ƙungiya,,
+app string,scheduleTransport,Transport,Sufuri,,
+app string,scheduleDistance,Distance from meeting point,Nisa daga wurin taro,,
+app string,scheduleTravelTime,Estimated travel time,Kiyasin lokacin tafiya,,
+app string,scheduleRoute,Route,Hanya,,
+app string,schedulePlace,Place to visit,Wurin ziyara,,
+app string,scheduleSettlementHead,Settlement head,Shugaban unguwa,,
+app string,scheduleTargets,Targets for the day,Manufofin yini,,
+app string,scheduleTargetHouseholds,Households,Gidaje,,
+app string,scheduleTargetDoses,Doses needed,Allurar da ake buƙata,,175% of English — check layout
+app string,scheduleTargetVials,Vials given,Kwalabe da aka bayar,,182% of English — check layout
+app string,scheduleTargetSafetyBoxes,Safety boxes,Akwatunan tsaro,,
+app string,trackerUntitledActivity,Activity without a name,Aiki ba tare da suna,,
+app string,trackerStatus,Status,Matsayi,,
+app string,trackerStatusUnavailable,Status choices arrive with the next sync.,Za a samu zaɓin matsayi bayan daidaitawa ta gaba.,,
+app string,trackerHistoryTitle,Change history,Tarihin canje-canje,,
+app string,trackerHistoryEmpty,No changes recorded for this activity yet.,Ba a rubuta wani canji ga wannan aiki tukuna.,,
+app string,trackerHistoryOffline,The change history is kept on the server. It appears here when the app can reach it.,Ana ajiye tarihin canje-canje a uwar garke. Zai bayyana nan bayan app ɗin ya sami hanya.,,
+app string,trackerHistorySystem,From the action plan,Daga shirin aiki,,
+app string,trackerHistoryOpen,Change history,Tarihin canje-canje,,
+app string,trackerNoStatus,Not set,Ba a saita ba,,186% of English — check layout
+app string,trackerStartDate,Start date,Ranar farawa,,
+app string,trackerEndDate,End date,Ranar ƙarewa,,
+app string,trackerComments,Comments,Bayani,,
+app string,trackerNoComment,no comment,babu bayani,,
+app string,trackerSaveUpdate,Save update,Adana sabuntawa,,
+app string,trackerFromThePlan,From the plan,Daga shirin,,
+app string,trackerObjective,Objective,Manufa,,
+app string,trackerDescription,Description,Bayanin aiki,,
+app string,trackerResponsible,Responsible,Mai kula,,
+app string,trackerMov,Means of verification,Hanyar tabbatarwa,,
+app string,trackerFrequency,Reporting frequency,Yawan bayar da rahoto,,
+app string,trackerReapplyTitle,Someone else changed this row,Wani ya canza wannan layin,,
+app string,trackerReapplyBody,"Their change was saved first. Check the current values below, then make your change again.","An adana canjinsu da farko. Duba halin yanzu a ƙasa, sannan ka sake yin canjinka.",,
+app string,trackerReapplyServerNow,"Now on the server — status: {status}, comments: {comments}","Yanzu a saban — matsayi: {status}, bayani: {comments}",,
+app string,trackerEmpty,Your activities appear here once a plan is in place for your communities.,Ayyukanka za su bayyana nan da zarar an shirya tsari don al'ummominka.,,
+app string,trackerFilterCommunity,This community,Wannan al'umma,,
+app string,trackerShowAllCommunities,Show all communities,Nuna dukan al'ummomi,,
+app string,trackerChooseCommunity,Choose a community above to see its activities.,Zaɓi al'umma a sama don ganin ayyukanta.,,
+app string,trackerCommunityLabel,Community,Al'umma,,
+app string,trackerAllCommunities,All communities,Dukan al'ummomi,,
+app string,trackerCommunityWithCount,"{name} ({count, plural, =1{1 activity} other{{count} activities}})","{name} ({count, plural, =1{aiki 1} other{ayyuka {count}}})",,
+app string,trackerEmptyCommunity,No activities for this community yet. They appear once its action plan is finalized and a manager syncs the tracker.,Babu ayyuka don wannan al'umma tukuna. Za su bayyana bayan an kammala shirin aiki kuma manaja ya daidaita bibiya.,,
+app string,trackerEmptyMine,No activity here names you yet. Turn off the filter to see all of them.,Babu aikin da ya ambace ka a nan tukuna. Kashe tacewa don ganin dukkansu.,,
+app string,trackerFilterMine,Mine,Nawa,,
+app string,trackerFilterMineHint,"Matches your name against who is responsible. It is written by hand, so keep the filter off if you cannot find yours.","Yana kwatanta sunanka da mai kula. An rubuta shi da hannu, don haka kashe tacewa idan ba ka sami naka ba.",,
+app string,trackerWaitingToSend,Waiting to send,Ana jiran aikawa,,
+app string,trackerNeedsReapply,Re-apply your change,Sake yin canjinka,,
+app string,trackerUnsentChange,Your change has not been sent yet,Ba a aika canjinka tukuna,,
+app string,trackerDiscardChange,Discard my change,Yar da canjina,,
+app string,trackerNoTracker,This row cannot be updated yet — it is still syncing.,Ba za a iya sabunta wannan layin ba tukuna — har yanzu ana daidaitawa.,,
+app string,trackerUpdateQueued,Update saved. It will send when there is a connection.,An adana sabuntawa. Za a aika idan an sami hanyar sadarwa.,,
+app string,trackerNothingChanged,"Nothing changed, so nothing was sent.","Babu abin da ya canza, don haka ba a aika kome ba.",,
+app string,trackerRowsInCommunity,"{count, plural, =1{1 activity} other{{count} activities}}","{count, plural, =1{aiki 1} other{ayyuka {count}}}",,
+app string,repeatableProgress,{done} of {total} done,{done} daga {total} an gama,,
+app string,repeatableCardDone,Answered,An amsa,,
+app string,supervisionNoAreaAssessed,"Mark at least one focus area Done, Not done or N/A before sending this visit.","Yi alama a kalla wuri ɗaya: An yi, Ba a yi ba ko Bai dace ba, kafin aika wannan ziyarar.",,
+app string,attendanceNameRequired,Enter this attendee's full name.,Shigar da cikakken sunan mai halarta.,,
+app string,attendanceDuplicateNotice,{name} is already on this sheet with the same phone number. Keep both only if two different people signed.,{name} yana kan wannan takardar tare da lambar waya guda. Ka bar duka biyu kawai idan mutane biyu daban-daban suka sa hannu.,,
+app string,supervisionReportTitle,Visit report,Rahoton ziyara,,
+app string,supervisionReportMissing,This visit is no longer on the device.,Wannan ziyarar ba ta kan wayar ba.,,
+app string,supervisionCompliance,How the visit went,Yadda ziyarar ta kasance,,
+app string,supervisionDone,Done,An yi,,
+app string,supervisionNotDone,Not done,Ba a yi ba,,
+app string,supervisionNotApplicable,N/A,Bai dace ba,,367% of English — check layout
+app string,supervisionNotAssessed,Not assessed,Ba a duba ba,,
+app string,supervisionUnassessed,"{count, plural, =1{1 area was not assessed} other{{count} areas were not assessed}}","{count, plural, =1{Ba a duba wuri 1 ba} other{Ba a duba wurare {count} ba}}",,
+app string,supervisionAreas,Focus areas,Wuraren da aka duba,,173% of English — check layout
+app string,supervisionObservations,Observations,Abin da aka gani,,
+app string,supervisionFollowUp,Follow-up action,Matakin bibiya,,
+app string,supervisionOpenFollowUps,Follow-up actions,Matakan bibiya,,
+app string,supervisionGeneralComments,General comments,Bayani na gaba ɗaya,,
+app string,sheetTitle,Paper attendance sheet,Takardar halarta,,
+app string,sheetPhotograph,Photograph the sheet,Ɗauki hoton takarda,,
+app string,sheetEmptyTitle,No photographs yet,Babu hoto tukuna,,
+app string,sheetEmptyBody,Photograph the signed paper sheet and it will be handed to a reviewer to type in.,"Ɗauki hoton takardar da aka sa hannu, za a mika ta ga mai duba don shigar da ita.",,
+app string,sheetExplainer,Someone with a bigger screen types these in. You do not need to enter the names here.,Wanda ke da babban allo zai shigar da waɗannan. Ba sai ka shigar da sunayen a nan ba.,,
+app string,sheetQueued,Photograph saved. It will be sent when there is a connection.,An adana hoto. Za a aika idan an sami hanyar sadarwa.,,
+app string,sheetStateWaiting,Waiting to send,Ana jiran aikawa,,
+app string,sheetStateHandedIn,Handed in,An mika,,
+app string,sheetStateNeedsAttention,This could not be sent,Ba a iya aika wannan ba,,
+app string,sheetSize,{kb} KB,{kb} KB,,same as English — check
+app string,sheetDetails,Details,Cikakken bayani,,214% of English — check layout
+app string,sheetOpenPaperPath,Signed on paper instead?,An sa hannu a takarda ne?,,
+app string,sheetHeldCount,"{count, plural, =0{No photographs yet} =1{1 photograph held} other{{count} photographs held}}","{count, plural, =0{Babu hoto tukuna} =1{Hoto 1 a hannu} other{Hotuna {count} a hannu}}",,
+app string,splashTagline,Mobilize · Monitor · Report,Tattarawa · Sa ido · Bayar da rahoto,,
+app string,splashPreparing,Getting things ready…,Ana shirya abubuwa…,,
+app string,sheetNeedsTitle,"Give the session a name first, then photograph the sheet.","Ka fara ba wa taron suna, sannan ka ɗauki hoton takarda.",,
+app string,sheetDuplicate,You have already photographed this sheet. It is on its way.,Ka riga ka ɗauki hoton wannan takarda. Tana kan hanya.,,
+app string,sheetPrunedFreed,Handed in · no longer taking space on this phone,An mika · ba ta ƙara ɗaukar wuri a wannan waya,,
+app string,sheetStorageFullTitle,No room for more photographs,Babu sauran wuri don ƙarin hotuna,,
+app string,sheetStorageFullBody,This phone has reached its 500 MB limit for photographs. Your forms are not affected and will still be saved and sent. Free up space in Settings → Storage.,Wannan waya ta cika iyakar 500 MB na hotuna. Ba ruwan fom-fom naka da wannan — za a ci gaba da adana su da aika su. Saki wuri a Saituna → Ajiya.,,
+app string,storageNearlyFull,Photograph storage is nearly full,Wurin ajiyar hotuna ya kusa cika,,
+app string,storageFreeSpaceHint,Photographs the office already has are removed on their own. You can also free space now in Settings → Storage.,Hotunan da ofis ya riga ya samu ana cire su da kan su. Hakanan za ka iya saki wuri yanzu a Saituna → Ajiya.,,
+app string,storageUsedOf,{used} MB of {total} MB used,An yi amfani da {used} MB daga {total} MB,,
+app string,storagePhotographsHeld,"{count, plural, =0{No photographs on this phone} =1{1 photograph on this phone} other{{count} photographs on this phone}}","{count, plural, =0{Babu hoto a wannan waya} =1{Hoto 1 a wannan waya} other{Hotuna {count} a wannan waya}}",,
+app string,storageBreakdown,What is using it,Abin da ke amfani da shi,,
+app string,storageRowWaiting,Waiting to send,Ana jiran aikawa,,
+app string,storageRowAttention,Could not be sent,Ba a iya aikawa ba,,
+app string,storageRowFreeable,Can be freed now,Ana iya saki yanzu,,
+app string,storageRowAlreadyFreed,Already freed,An riga an saki,,
+app string,storageFreeSpace,Free up space,Saki wuri,,
+app string,storageFreedBody,Freed {mb} MB.,An saki {mb} MB.,,
+app string,storageNothingToFree,Nothing to free — everything the office has was already removed.,Babu abin saki — an riga an cire duk abin da ofis ya samu.,,
+app string,storageFormsSafe,"Only photographs count towards this limit. Forms, drafts and anything waiting to be sent are never removed to save space.","Hotuna kawai ke shiga wannan iyaka. Ba a taɓa cire fom-fom, daftari, ko abin da ke jiran aikawa don samun wuri ba.",,
+app string,storageSending,When photographs are sent,Lokacin da ake aika hotuna,,
+app string,storageWifiOnly,Only on Wi-Fi,A kan Wi-Fi kawai,,
+app string,storageWifiOnlyHint,Photographs wait for Wi-Fi instead of using mobile data. Forms are always sent straight away.,Hotuna za su jira Wi-Fi maimakon amfani da bayanan waya. Ana aika fom-fom nan take kullum.,,
+app string,storageChargingOnly,Only while charging,Sa'ad da ake caji kawai,,
+app string,storageChargingOnlyHint,Photographs wait until the phone is plugged in.,Hotuna za su jira har sai an sa waya a caji.,,
+app string,storageWaitingForWifi,Waiting for Wi-Fi,Ana jiran Wi-Fi,,
+app string,storageWaitingForCharger,Waiting to be plugged in,Ana jiran a sa a caji,,
+app string,settingsSyncBody,"What is waiting to be sent, and how fresh your places and forms are.","Abin da ke jiran aikawa, da sabon lokacin da aka samu wurare da fom-fom.",,
+app string,settingsBiometric,Unlock with a fingerprint,Buɗe da ɗan yatsa,,
+app string,settingsBiometricBody,Use your fingerprint instead of typing the PIN.,Yi amfani da ɗan yatsanka maimakon buga PIN.,,
+app string,aboutTagline,"Community mobilization, monitoring and reporting, offline first.","Tattara al'umma, sa ido da bayar da rahoto, ba tare da intanet ba.",,
+app string,aboutVersion,Version,Sigar manhaja,,186% of English — check layout
+app string,aboutInstance,Sending to,Ana aikawa zuwa,,
+app string,aboutInstanceNone,No server set yet,Ba a saita sabar ba tukuna,,153% of English — check layout
+app string,aboutLicences,Open-source licences,Lasisin buɗaɗɗen manhaja,,
+app string,aboutLicencesBody,This app is built on open-source software. Their licences are listed here.,An gina wannan manhaja a kan buɗaɗɗun manhajoji. An lissafa lasisinsu a nan.,,
+app string,pinChangeTitle,Change your PIN,Canza PIN naka,,
+app string,orgProfileTitle,Your organization,Ƙungiyar ka,,
+app string,orgProfileEmptyTitle,Not received yet,Ba a samu tukuna,,
+app string,orgProfileEmptyBody,Your organization's details arrive the next time this phone syncs.,Bayanan ƙungiyar ka za su zo lokacin da wannan waya ta yi sync na gaba.,,
+app string,orgProfileUnnamed,Organization,Ƙungiya,,
+app string,orgProfileCompliance,{supplied} of {total} registration items supplied,An bayar da {supplied} daga {total} na abubuwan rajista,,
+app string,orgProfileElements,Registration items,Abubuwan rajista,,
+app string,orgProfileNotSupplied,Not supplied yet,Ba a bayar ba tukuna,,
+app string,settingsOrgProfileBody,"Your organization's name, logo and registration progress.","Sunan ƙungiyar ka, tambarinta da matakin rajistarta.",,
+app string,navHome,Home,Gida,,
+app string,navMore,More,Ƙari,,
+app string,moreTitle,More,Ƙari,,
+app string,moreSubtitle,"Schedule, organization and settings","Jadawali, ƙungiya da saituna",,
+app string,moreOrganization,Organization,Ƙungiya,,
+app string,homeGreetingMorning,"Good morning,","Barka da safiya,",,
+app string,homeGreetingAfternoon,"Good afternoon,","Barka da rana,",,
+app string,homeGreetingEvening,"Good evening,","Barka da yamma,",,
+app string,homeGreetingFallback,"Welcome back,","Barka da dawowa,",,
+app string,homeYou,You,Kai,,
+app string,homeStartCapture,Start a capture,Fara tattarawa,,
+app string,homeResumeTitle,Pick up where you left off,Ci gaba daga inda ka tsaya,,
+app string,quadrantComputed,Worked out from your two answers — not editable,An samo shi daga amsoshinka biyu — ba a gyarawa,,
+option list: yes_no,yes,Yes,,,MISSING
+option list: yes_no,no,No,,,MISSING
+option list: sex,male,Male,,,MISSING
+option list: sex,female,Female,,,MISSING
+option list: age_category,18_24_years,18-24 years,,,MISSING
+option list: age_category,25_34_years,25-34 years,,,MISSING
+option list: age_category,35_44_years,35-44 years,,,MISSING
+option list: age_category,45_54_years,45-54 years,,,MISSING
+option list: age_category,55_64_years,55-64 years,,,MISSING
+option list: age_category,65_plus_years,65+ years,,,MISSING
+option list: employment_type,full_time,Full-Time,,,MISSING
+option list: employment_type,contract,Contract,,,MISSING
+option list: qualifications,ssce,SSCE,,,MISSING
+option list: qualifications,nce_ond,NCE/OND,,,MISSING
+option list: qualifications,hnd_bsc,HND/BSC,,,MISSING
+option list: qualifications,post_graduate,Post Graduate (PDG/MSC),,,MISSING
+option list: qualifications,others,Others,,,MISSING
+option list: trainings,community_mobilization,Community Mobilization,,,MISSING
+option list: trainings,m_and_e,Monitoring and Evaluation,,,MISSING
+option list: trainings,stakeholder_engagement,Stakeholder Engagement & Management,,,MISSING
+option list: trainings,program_management,Program Management,,,MISSING
+option list: trainings,report_writing,Report Writing and Documentation,,,MISSING
+option list: trainings,strategic_planning,Strategic Planning,,,MISSING
+option list: languages_spoken,hausa,Hausa,,,MISSING
+option list: languages_spoken,igbo,Igbo,,,MISSING
+option list: languages_spoken,yoruba,Yoruba,,,MISSING
+option list: languages_spoken,pidgin,Pidgin English,,,MISSING
+option list: languages_spoken,fulfulde,Fulfulde,,,MISSING
+option list: languages_spoken,english,English,,,MISSING
+option list: languages_spoken,others,Others,,,MISSING
+option list: core_skills,information_technology,Information Technology,,,MISSING
+option list: core_skills,inter_personal_communication,Inter-Personal Communication,,,MISSING
+option list: core_skills,decision_making,Decision Making,,,MISSING
+option list: core_skills,analytical_skills,Analytical Skills,,,MISSING
+option list: core_skills,problem_solving,Problem Solving Skills,,,MISSING
+option list: it_skills,ms_word,MS Word,,,MISSING
+option list: it_skills,ms_excel,MS Excel,,,MISSING
+option list: it_skills,ms_powerpoint,MS PowerPoint,,,MISSING
+option list: data_applications,kobo_collect,Kobo Collect,,,MISSING
+option list: data_applications,commcare,COMM-CARE,,,MISSING
+option list: data_applications,survey_cto,Survey CTO,,,MISSING
+option list: data_applications,odk,ODK,,,MISSING
+option list: data_applications,dhis,DHIS,,,MISSING
+option list: experience_band,1-5,1-5 Years,,,MISSING
+option list: experience_band,5-10,5-10 Years,,,MISSING
+option list: experience_band,10-15,10-15 Years,,,MISSING
+option list: experience_band,15-20,15-20 Years,,,MISSING
+option list: registration_type,business_name,Business name,,,MISSING
+option list: registration_type,private_company,Private company (LTD),,,MISSING
+option list: registration_type,public_company,Public company (Plc),,,MISSING
+option list: registration_type,company_limited_by_guarantee,Company limited by Guarantee (Ltd/Gte),,,MISSING
+option list: registration_type,incorporated_trustees,Incorporated Trustees,,,MISSING
+option list: registration_type,limited_liability_partnership,Limited Liability Partnership (LLP),,,MISSING
+option list: registration_type,limited_partnership,Limited Partnership,,,MISSING
+option list: board_roles,chairman_of_the_board,Chairman of the Board,,,MISSING
+option list: board_roles,secretary_of_the_board,Secretary of the Board,,,MISSING
+option list: board_roles,trustee_member,Trustee Member,,,MISSING
+option list: executive_roles,legal_adviser,Legal Adviser,,,MISSING
+option list: executive_roles,board_of_trustees,Board of Trustees (BoT),,,MISSING
+option list: executive_roles,board_of_directors,Board of Directors,,,MISSING
+option list: executive_roles,executive_director_ceo,Executive Director/CEO,,,MISSING
+option list: executive_roles,program_director_country_lead,Program Director/Country Lead,,,MISSING
+option list: executive_roles,chief_finance_officer,Chief Finance Officer,,,MISSING
+option list: governance_documents,constitution,Constitution,,,MISSING
+option list: governance_documents,memorandum,Memorandum,,,MISSING
+option list: governance_documents,articles_of_association,Articles of Association,,,MISSING
+option list: governance_documents,cac_status_report,CAC Status Report,,,MISSING
+option list: governance_documents,terms_of_reference,Terms of Reference (ToR),,,MISSING
+option list: governance_documents,delegation_of_authority_matrix,Delegation of Authority Matrix (DoA),,,MISSING
+option list: governance_documents,code_of_conduct_ethics,Code of Conduct/Ethics,,,MISSING
+option list: licenses_permits,cac_certificate_of_incorporation_status_report,CAC Certificate of Incorporation/Status Report,,,MISSING
+option list: licenses_permits,tax_identification_number,Tax Identification Number (TIN),,,MISSING
+option list: licenses_permits,tax_clearance_certificate,Tax Clearance Certificate (TCC),,,MISSING
+option list: licenses_permits,other,Other,,,MISSING
+option list: thematic_areas,health,Health,,,MISSING
+option list: thematic_areas,wash,WASH,,,MISSING
+option list: thematic_areas,humanitarian,Humanitarian,,,MISSING
+option list: thematic_areas,education,Education,,,MISSING
+option list: thematic_areas,security,Security,,,MISSING
+option list: thematic_areas,climate_environment,Climate/Environment,,,MISSING
+option list: thematic_areas,others,Others,,,MISSING
+option list: target_population,youth,Youth,,,MISSING
+option list: target_population,women,Women,,,MISSING
+option list: target_population,children,Children,,,MISSING
+option list: target_population,rural_communities,Rural Communities,,,MISSING
+option list: target_population,people_with_disabilities,People with Disabilities (PWD),,,MISSING
+option list: accessibility_status,hard_to_reach,Hard to reach,,,MISSING
+option list: accessibility_status,easy_access,Easy access,,,MISSING
+option list: accessibility_status,accessible,Accessible,,,MISSING
+option list: accessibility_status,riverine,Riverine,,,MISSING
+option list: road_accessibility,all_season,Motorable all year,,,MISSING
+option list: road_accessibility,dry_season_only,Motorable in dry season only,,,MISSING
+option list: road_accessibility,footpath_only,Footpath only,,,MISSING
+option list: road_accessibility,waterway,Reachable by water only,,,MISSING
+option list: road_accessibility,no_access,No road access,,,MISSING
+option list: security_situation,stable,Stable,Kwanciyar hankali,,
+option list: security_situation,tense,Tense / watchful,Ɗan tashin hankali,,
+option list: security_situation,conflict_prone,Conflict-prone,Mai saurin rikici,,
+option list: security_situation,inaccessible,Inaccessible (insecurity),Ba a iya shiga saboda rashin tsaro,,
+option list: structure_type,health_facilities,Health Facilities,,,MISSING
+option list: structure_type,traditional_institutions,Traditional Institutions,,,MISSING
+option list: structure_type,religious_institution,Religious Institution,,,MISSING
+option list: structure_type,security_agent_vigilante_group,Security Agent/Vigilante group,,,MISSING
+option list: structure_type,schools,Schools,,,MISSING
+option list: structure_type,markets_and_days,Markets & Days,,,MISSING
+option list: structure_type,financial_institutions,Financial Institutions,,,MISSING
+option list: influencer_influence_level,high_influence,High-Influence,,,MISSING
+option list: influencer_influence_level,low_influence,Low-Influence,,,MISSING
+option list: community_org_type,cbo,CBO,,,MISSING
+option list: community_org_type,fbo,FBO,,,MISSING
+option list: priority_sectors,health,Health,,,MISSING
+option list: priority_sectors,education,Education,,,MISSING
+option list: priority_sectors,wash,WASH,,,MISSING
+option list: priority_sectors,livelihoods,Livelihoods,,,MISSING
+option list: priority_sectors,protection,Protection,,,MISSING
+option list: priority_sectors,others,Others,,,MISSING
+option list: influence_level,high,High,,,MISSING
+option list: influence_level,low,Low,,,MISSING
+option list: interest_level,high,High,,,MISSING
+option list: interest_level,low,Low,,,MISSING
+option list: engagement_strategy,meetings,Meetings,,,MISSING
+option list: engagement_strategy,awareness_sensitization,Awareness/Sensitization,,,MISSING
+option list: engagement_strategy,mobilization,Mobilization,,,MISSING
+option list: engagement_strategy,demand_creation,Demand Creation,,,MISSING
+option list: engagement_strategy,media_engagement,Media engagement,,,MISSING
+option list: engagement_strategy,others,Others,,,MISSING
+option list: engagement_strategy,awareness,Awareness / sensitization (legacy code),,,MISSING
+option list: engagement_strategy,media,Media engagement (legacy code),,,MISSING
+option list: resource_functional_status,functional,Functional,,,MISSING
+option list: resource_functional_status,non_functional,Non-Functional,,,MISSING
+option list: plan_activity_status,planned,Planned,An shirya,,
+option list: plan_activity_status,ongoing,Ongoing,Ana ci gaba,,
+option list: plan_activity_status,completed,Completed,An kammala,,
+option list: common_diseases,malaria,Malaria,,,MISSING
+option list: common_diseases,tuberculosis,Tuberculosis,,,MISSING
+option list: common_diseases,hiv_aids,HIV/AIDS,,,MISSING
+option list: common_diseases,cholera,Cholera,,,MISSING
+option list: common_diseases,lassa_fever,Lassa Fever,,,MISSING
+option list: common_diseases,measles,Measles,,,MISSING
+option list: common_diseases,yellow_fever,Yellow Fever,,,MISSING
+option list: common_diseases,meningitis,Meningitis,,,MISSING
+option list: common_diseases,hepatitis,Hepatitis,,,MISSING
+option list: facility_functionality,functional,Functional,,,MISSING
+option list: facility_functionality,non_functional,Non-functional,,,MISSING
+option list: sanitation_status,improved,Improved sanitation,,,MISSING
+option list: sanitation_status,basic,Basic sanitation,,,MISSING
+option list: sanitation_status,limited,Limited sanitation,,,MISSING
+option list: sanitation_status,unimproved,Unimproved sanitation,,,MISSING
+option list: sanitation_status,open_defecation,Open defecation,,,MISSING
+option list: water_sources,piped_water,Piped water,,,MISSING
+option list: water_sources,borehole,Borehole,,,MISSING
+option list: water_sources,protected_well,Protected well,,,MISSING
+option list: water_sources,unprotected_well,Unprotected well,,,MISSING
+option list: water_sources,spring,Spring,,,MISSING
+option list: water_sources,rainwater,Rainwater,,,MISSING
+option list: water_sources,vendor_water,Vendor water,,,MISSING
+option list: water_sources,sachet_water,Sachet water,,,MISSING
+option list: water_sources,bottled_water,Bottled water,,,MISSING
+option list: water_sources,surface_water,Surface water,,,MISSING
+option list: water_sources,other,Other,,,MISSING
+option list: water_reliability,reliable,Reliable,,,MISSING
+option list: water_reliability,unreliable,Unreliable,,,MISSING
+option list: school_status,functional,Functional,,,MISSING
+option list: school_status,partially_functional,Partially Functional,,,MISSING
+option list: school_status,non_functional,Non-Functional,,,MISSING
+option list: school_status,closed_temporarily,Closed Temporarily,,,MISSING
+option list: school_status,closed_permanently,Closed Permanently,,,MISSING
+option list: school_status,under_construction,Under Construction,,,MISSING
+option list: school_status,under_renovation,Under Renovation/Rehabilitation,,,MISSING
+option list: school_status,relocated,Relocated,,,MISSING
+option list: school_status,damaged,Damaged by Disaster/Conflict,,,MISSING
+option list: economic_activities,agriculture,Agriculture (Crop Farming),,,MISSING
+option list: economic_activities,livestock,Livestock,,,MISSING
+option list: economic_activities,fishing,Fishing,,,MISSING
+option list: economic_activities,trading,Trading,,,MISSING
+option list: economic_activities,salaried_employment,Salaried Employment,,,MISSING
+option list: economic_activities,skilled_labour_artisan,Skilled Labour/Artisan,,,MISSING
+option list: economic_activities,small_business,Small Business,,,MISSING
+option list: economic_activities,mining,Mining,,,MISSING
+option list: economic_activities,oil_and_gas,Oil & Gas,,,MISSING
+option list: economic_activities,unemployed,Unemployed,,,MISSING
+option list: economic_activities,other,Other,,,MISSING
+option list: food_sources,own_crop_production,Own Crop Production,,,MISSING
+option list: food_sources,own_livestock_production,Own Livestock Production,,,MISSING
+option list: food_sources,fishing_aquaculture,Fishing/Aquaculture,,,MISSING
+option list: food_sources,hunting_gathering,Hunting/Gathering,,,MISSING
+option list: food_sources,purchased_from_market,Purchased from Market,,,MISSING
+option list: food_sources,food_assistance_relief_support,Food Assistance/Relief Support,,,MISSING
+option list: food_sources,school_feeding_programme,School Feeding Programme,,,MISSING
+option list: food_sources,gifts,Gifts,,,MISSING
+option list: impact_level,low,Low,,,MISSING
+option list: impact_level,medium,Medium,,,MISSING
+option list: impact_level,high,High,,,MISSING
+option list: actionable,yes,Yes,,,MISSING
+option list: actionable,no,No,,,MISSING
+option list: resource_availability,available,Available,,,MISSING
+option list: resource_availability,need,Need,,,MISSING
+option list: problem_category,social,Social,,,MISSING
+option list: problem_category,institutional,Institutional,,,MISSING
+option list: problem_category,technical,Technical,,,MISSING
+option list: priority_level,high,High,,,MISSING
+option list: priority_level,medium,Medium,,,MISSING
+option list: priority_level,low,Low,,,MISSING
+option list: dip_round_type,ipd,IPD,,,MISSING
+option list: dip_round_type,sipd,SIPD,,,MISSING
+option list: dip_round_type,mop_up,Mop-up,,,MISSING
+option list: transport_type,walk,Walk,,,MISSING
+option list: transport_type,motorcycle,Motorcycle,,,MISSING
+option list: transport_type,car,Car,,,MISSING
+option list: transport_type,keke_napep,Keke napep,,,MISSING
+option list: transport_type,jeep,Jeep,,,MISSING
+option list: transport_type,boat,Boat,,,MISSING
+option list: important_places,school_quranic,School - Quranic,,,MISSING
+option list: important_places,school_islamic,School - Islamic,,,MISSING
+option list: important_places,school_nursery,School - Nursery,,,MISSING
+option list: important_places,school_primary,School - Primary,,,MISSING
+option list: important_places,market,Market,,,MISSING
+option list: important_places,mosque,Mosque,,,MISSING
+option list: important_places,church,Church,,,MISSING
+option list: important_places,motor_park,Motor Park,,,MISSING
+option list: important_places,playground,Playground,,,MISSING
+option list: important_places,water_point,Water Point,,,MISSING
+option list: important_places,private_clinic,Private Clinic,,,MISSING
+option list: important_places,government_clinic,Government Clinic,,,MISSING
+option list: market_frequency,weekly,Weekly,,,MISSING
+option list: market_frequency,daily,Daily,,,MISSING
+option list: market_frequency,evening,Evening,,,MISSING
+option list: mobilization_strategies,meeting,Meeting,,,MISSING
+option list: mobilization_strategies,community_dialogue,Community dialogue,,,MISSING
+option list: mobilization_strategies,sensitization,Sensitization,,,MISSING
+option list: mobilization_strategies,engagement,Engagement,,,MISSING
+option list: mobilization_strategies,advocacy,Advocacy,,,MISSING
+option list: mobilization_strategies,communication,Communication,,,MISSING
+option list: advocacy_stakeholder_type,government,Government,,,MISSING
+option list: advocacy_stakeholder_type,ngo,NGO,,,MISSING
+option list: advocacy_stakeholder_type,donor_organisation,Donor organisation,,,MISSING
+option list: advocacy_stakeholder_type,individual,Individual,,,MISSING
+option list: advocacy_stakeholder_type,donor,Donor organisation (legacy code),,,MISSING
+option list: advocacy_method,meeting,Meeting,,,MISSING
+option list: advocacy_method,memo,Memo,,,MISSING
+option list: advocacy_method,event,Event,,,MISSING
+option list: advocacy_method,others,Others,,,MISSING
+option list: progress_status,pending,Pending,,,MISSING
+option list: progress_status,ongoing,Ongoing,,,MISSING
+option list: progress_status,completed,Completed,,,MISSING
+option list: communication_channels,radio,Radio,,,MISSING
+option list: communication_channels,television,Television,,,MISSING
+option list: communication_channels,sms_text_messages,SMS/Text Messages,,,MISSING
+option list: communication_channels,phone_calls,Phone Calls,,,MISSING
+option list: communication_channels,whatsapp,WhatsApp,,,MISSING
+option list: communication_channels,social_media,Social Media,,,MISSING
+option list: communication_channels,community_meetings,Community Meetings,,,MISSING
+option list: communication_channels,traditional_leaders,Traditional Leaders,,,MISSING
+option list: communication_channels,religious_leaders,Religious Leaders,,,MISSING
+option list: communication_channels,community_health_worker,Community Health Worker,,,MISSING
+option list: communication_channels,door_to_door_mobilization,Door-to-Door Mobilization,,,MISSING
+option list: communication_channels,other,Other,,,MISSING
+option list: communication_channels,sms,SMS (legacy code),,,MISSING
+option list: communication_channels,phone_call,Phone calls (legacy code),,,MISSING
+option list: communication_channels,community_meeting,Community meetings (legacy code),,,MISSING
+option list: communication_channels,religious_leader,Religious leaders (legacy code),,,MISSING
+option list: communication_channels,traditional_leader,Traditional leaders (legacy code),,,MISSING
+option list: communication_channels,door_to_door,Door-to-Door Mobilization (legacy code),,,MISSING
+option list: message_frequency,daily,Daily,,,MISSING
+option list: message_frequency,weekly,Weekly,,,MISSING
+option list: message_frequency,monthly,Monthly,,,MISSING
+option list: message_frequency,quarterly,Quarterly,,,MISSING
+option list: message_frequency,semi_annual,Semi-Annual,,,MISSING
+option list: message_frequency,annual,Annual,,,MISSING
+option list: comms_languages,english,English,,,MISSING
+option list: comms_languages,hausa,Hausa,,,MISSING
+option list: comms_languages,others,Others,,,MISSING
+option list: readiness_status,yes,Yes,,,MISSING
+option list: readiness_status,partly,Partly,,,MISSING
+option list: readiness_status,no,No,,,MISSING
+option list: sustainability_areas,community_ownership,Community Ownership,,,MISSING
+option list: sustainability_areas,leadership_governance,Leadership & Governance,,,MISSING
+option list: sustainability_areas,funding_resource_mobilization,Funding & Resource Mobilization,,,MISSING
+option list: sustainability_areas,capacity_building,Capacity Building,,,MISSING
+option list: sustainability_areas,government_engagement,Government Engagement,,,MISSING
+option list: sustainability_areas,partnerships_networking,Partnerships & Networking,,,MISSING
+option list: sustainability_areas,monitoring_documentation,Monitoring & Documentation,,,MISSING
+option list: sustainability_areas,resource_management_maintenance,Resource Management & Maintenance,,,MISSING
+option list: sustainability_areas,community_contribution,Community Contribution,,,MISSING
+option list: sustainability_areas,risk_management,Risk Management,,,MISSING
+option list: supervision_status,done,Done,,,MISSING
+option list: supervision_status,not_done,Not done,,,MISSING
+option list: supervision_status,not_applicable,Not applicable,,,MISSING
+option list: supervision_focus_areas,community_mobilization_process,Community Mobilization Process,,,MISSING
+option list: supervision_focus_areas,adherence_to_workplan_schedule,Adherence to workplan/Schedule,,,MISSING
+option list: supervision_focus_areas,participation_of_target_groups,"Participation of target groups (women, youth, etc.)",,,MISSING
+option list: supervision_focus_areas,stakeholder_engagement_and_coordination,Stakeholder engagement & coordination,,,MISSING
+option list: supervision_focus_areas,communication_and_messaging_accuracy,Communication & messaging accuracy,,,MISSING
+option list: supervision_focus_areas,visibility_branding_of_project,Visibility/branding of project,,,MISSING
+option list: supervision_focus_areas,timeliness_of_activity_implementation,Timeliness of activity implementation,,,MISSING
+option list: supervision_focus_areas,resource_use_and_availability,Resource use and availability,,,MISSING
+option list: supervision_focus_areas,challenges_encountered,Challenges encountered,,,MISSING
+option list: supervision_focus_areas,mitigations,Mitigations,,,MISSING
+option list: supervision_focus_areas,community_feedback_captured,Community feedback captured,,,MISSING
+option list: supervision_focus_areas,safeguarding_do_no_harm_compliance,Safeguarding/Do No Harm compliance,,,MISSING
+option list: supervision_focus_areas,documentation_and_reporting,"Documentation and reporting (attendance, photos)",,,MISSING
+option list: vaccine_types,nopv2,nOPV2,,,MISSING
+option list: vaccine_types,bopv,bOPV,,,MISSING
+option list: noncompliance_reason_codes,placeholder_pending_eha,TBC — standard NPHCDA reason codes to be confirmed with eHA,,,MISSING

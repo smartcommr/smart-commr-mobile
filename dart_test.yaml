@@ -1,0 +1,12 @@
+# Test tags (Phase 5).
+#
+# `live` marks tests that talk to a real backend over the network. They are
+# **not** skipped here on purpose — the suite itself checks for
+# COMMR_LIVE_BASE_URL and skips when it is absent, so `flutter test` stays green
+# on a laptop with no docker-dev running while still running for real the moment
+# an instance is named. Declaring the tag is what makes it selectable:
+#
+#   COMMR_LIVE_BASE_URL=http://<lan-ip>:8000 flutter test test/live --tags live
+#   flutter test --exclude-tags live          # what CI runs
+tags:
+  live:

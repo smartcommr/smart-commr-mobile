@@ -1,0 +1,66 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Sync engine (background only — the UI never touches the network) -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- GeoPoint capture at submission moments only; no tracking (SAD §9.5) -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <!-- Attendance sheet photos, photo fields (M-MON04-030) -->
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <!--
+      RECORD_AUDIO was declared here for the voice-note affordance and removed
+      on 2026-08-03, when that was dropped from Phase 11 (docs/FUTURE_VOICE_NOTES.md).
+      Nothing in the app ever asked for the microphone, so this was a dangerous
+      permission a worker can read on the install screen with no feature behind
+      it. Re-add it in the same commit that adds the recorder, not before.
+    -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+
+    <!--
+      No backups, of any kind (12.5, M-NFR-005).
+
+      `allowBackup` defaults to **true**, so until this line existed the
+      encrypted store, the media vault and shared_preferences were all eligible
+      for Android's automatic cloud backup and for `adb backup` — a copy of
+      household-level data about real families, leaving the handset for a Google
+      account nobody in the programme controls. That is the same objection this
+      project raises to analytics SDKs, arriving through a platform default
+      rather than through a dependency.
+
+      The database is SQLCipher-encrypted and its key lives in the keystore,
+      which is not itself backed up — so a restored copy would not open on
+      another device. That is a reason the exposure is smaller than it looks, not
+      a reason to allow it: the ciphertext is still exfiltrated, and Phase 2's
+      PIN-KEK backup exists precisely so that secrets can survive being moved.
+
+      `dataExtractionRules` and `fullBackupContent` are deliberately absent
+      rather than set to empty rule sets — with backup off there is nothing for
+      them to scope, and an empty rules file reads as "these are the rules"
+      instead of "there are no backups".
+    -->
+    <application
+        android:label="SMART CoMM-R"
+        android:name="${applicationName}"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:taskAffinity=""
+            android:theme="@style/LaunchTheme"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+            android:hardwareAccelerated="true"
+            android:windowSoftInputMode="adjustResize">
+            <meta-data
+              android:name="io.flutter.embedding.android.NormalTheme"
+              android:resource="@style/NormalTheme"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2"/>
+    </application>
+</manifest>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Splash for API 26–30, where the window background *is* the splash.
+
+  API 31+ ignores this and uses values-v31/styles.xml instead. Both draw the same mark
+  on the same navy, and that is the point: the OS splash, this drawable and Flutter's
+  own SplashScreen all share brand_navy, so the two handoffs (window → engine → first
+  frame) have nothing to flash. A white default here is what produces the pale blink
+  every Flutter app does by default, and on a 2 GB handset with an 8 s debug cold start
+  it is not a blink, it is a second of white.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/brand_navy" />
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@drawable/splash_mark" />
+    </item>
+</layer-list>
