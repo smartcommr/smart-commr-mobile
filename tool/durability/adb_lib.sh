@@ -15,7 +15,7 @@
 
 set -euo pipefail
 
-APP_ID="${APP_ID:-africa.ehealth.smart_commr}"
+APP_ID="${APP_ID:-org.smartcommr.app}"
 MAIN_ACTIVITY="${MAIN_ACTIVITY:-.MainActivity}"
 DEVICE="${DEVICE:-}"
 DEV_PIN="${DEV_PIN:-4321}"
@@ -205,7 +205,7 @@ resolve_instance_url() {
 #
 # On an emulator this never came up. On a phone with a SIM in it, tapping blind is
 # not an acceptable default, so every tap goes through here first.
-APP_PACKAGE="${APP_PACKAGE:-africa.ehealth.smart_commr}"
+APP_PACKAGE="${APP_PACKAGE:-org.smartcommr.app}"
 
 app_has_focus() {
   # The grep runs **on the device** and the result is compared as a string.

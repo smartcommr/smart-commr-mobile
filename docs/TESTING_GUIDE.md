@@ -45,12 +45,12 @@ cd ~/Desktop/projects/personal/smart_comm-r && docker compose -f docker-compose.
 ```bash
 adb shell cmd connectivity airplane-mode enable|disable   # offline simulation
 adb shell svc wifi disable && adb shell svc data disable   # granular network kill
-adb shell am force-stop africa.ehealth.smart_commr         # process kill (no cleanup)
+adb shell am force-stop org.smartcommr.app         # process kill (no cleanup)
 adb reboot                                                  # durability tests
 adb emu geo fix <lng> <lat>                                 # mock GPS (emulator console)
 adb shell dumpsys battery set level 15 / set ac off         # battery states
-adb shell cmd jobscheduler run -f africa.ehealth.smart_commr <job-id>  # force WorkManager
-adb uninstall africa.ehealth.smart_commr                    # fresh-install tests
+adb shell cmd jobscheduler run -f org.smartcommr.app <job-id>  # force WorkManager
+adb uninstall org.smartcommr.app                    # fresh-install tests
 ```
 
 ---
@@ -235,7 +235,7 @@ adb uninstall africa.ehealth.smart_commr                    # fresh-install test
   still say the scores changed: the whole design rests on that fact living in
   the draft row rather than in memory.
 
-      adb shell am force-stop africa.ehealth.smart_commr
+      adb shell am force-stop org.smartcommr.app
 
 - **MOB-10's step count is derived, so watch it change.** Pick an assessment,
   tap Next, and the wizard should gain one step per identified need with the
