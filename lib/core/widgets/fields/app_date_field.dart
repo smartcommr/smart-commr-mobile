@@ -93,6 +93,10 @@ class AppDateField extends StatelessWidget {
   }
 
   Future<void> _pick(BuildContext context) async {
+    // Drop text focus first. Left focused, the field regains it when the picker
+    // closes, the keyboard reopens, and Gboard commits a suggestion into it —
+    // "08035556677 to" on a handset, 2026-11-23. Unfocusing also saves it.
+    FocusManager.instance.primaryFocus?.unfocus();
     unawaited(HapticFeedback.selectionClick());
     final now = DateTime.now();
     final picked = await showDatePicker(

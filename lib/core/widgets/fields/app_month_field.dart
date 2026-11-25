@@ -117,6 +117,10 @@ class AppMonthField extends StatelessWidget {
   }
 
   Future<void> _pick(BuildContext context, DateTime? current) async {
+    // Drop text focus first. Left focused, the field regains it when the picker
+    // closes, the keyboard reopens, and Gboard commits a suggestion into it —
+    // "08035556677 to" on a handset, 2026-11-23. Unfocusing also saves it.
+    FocusManager.instance.primaryFocus?.unfocus();
     final chosen = await showModalBottomSheet<String>(
       context: context,
       useSafeArea: true,

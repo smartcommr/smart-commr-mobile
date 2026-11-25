@@ -155,6 +155,10 @@ class PickerRow extends StatelessWidget {
   }
 
   Future<void> _openSheet(BuildContext context) async {
+    // Drop text focus first. Left focused, the field regains it when the picker
+    // closes, the keyboard reopens, and Gboard commits a suggestion into it —
+    // "08035556677 to" on a handset, 2026-11-23. Unfocusing also saves it.
+    FocusManager.instance.primaryFocus?.unfocus();
     unawaited(HapticFeedback.selectionClick());
     final options = await load();
     if (!context.mounted) return;
