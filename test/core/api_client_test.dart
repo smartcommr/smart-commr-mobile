@@ -37,8 +37,12 @@ class _FakeAdapter implements HttpClientAdapter {
     return queue.removeAt(0);
   }
 
+  /// Set when someone closes this transport — which nobody but the app's own
+  /// client should ever do (see the 'shared transport' group).
+  bool closed = false;
+
   @override
-  void close({bool force = false}) {}
+  void close({bool force = false}) => closed = true;
 }
 
 void main() {
@@ -321,6 +325,25 @@ void main() {
       expect(sessionExpired, isFalse);
       expect(await tokens.refreshToken(), 'still-good',
           reason: 'a refusal to authorise is not a dead credential');
+    });
+  });
+
+  // Regression, found on an Infinix X6837 against the local stack on 2026-11-23:
+  // `putBytesToUrl` / `getBytesFromUrl` borrow the app client's adapter for a
+  // bare Dio and then called `bare.close(force: true)` — which closes the
+  // *adapter*. Every request after the first sheet page then failed as
+  // "unknown" until the app was restarted, so the confirm never left the phone.
+  group('shared transport', () {
+    test('a presigned PUT leaves the app client usable', () async {
+      adapter.script('PUT https://store.test/b/k?sig=1', ResponseBody.fromString('', 200));
+      await client.putBytesToUrl('https://store.test/b/k?sig=1', [1, 2, 3], contentType: 'image/jpeg');
+      expect(adapter.closed, isFalse);
+    });
+
+    test('a logo GET leaves the app client usable', () async {
+      adapter.script('GET https://store.test/logo.png', ResponseBody.fromBytes([1, 2, 3], 200));
+      await client.getBytesFromUrl('https://store.test/logo.png');
+      expect(adapter.closed, isFalse);
     });
   });
 }

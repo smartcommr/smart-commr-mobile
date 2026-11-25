@@ -187,9 +187,12 @@ class ApiClient {
       );
     } on DioException catch (e) {
       throw ErrorMapper.fromDio(e);
-    } finally {
-      bare.close(force: true);
     }
+    // No `bare.close()`: `Dio.close` closes its adapter, and the adapter is the
+    // *shared* one above. Closing it force-closed the app's own HttpClient, so
+    // after the first sheet page went up every later request in the process
+    // failed as DioExceptionType.unknown ("unknown") until the app restarted —
+    // the confirm never left the phone. `bare` holds nothing else to release.
   }
 
   /// Fetches bytes from a presigned GET url, with no bearer token.
@@ -225,9 +228,8 @@ class ApiClient {
       // Null, not a throw: a logo that will not download is a cosmetic absence,
       // and the caller is a pull that must not fail over one.
       return null;
-    } finally {
-      bare.close(force: true);
     }
+    // No `bare.close()` — it would close the shared adapter; see [putBytesToUrl].
   }
 
   /// Reachability probe (BUILD_PLAN 5.1). Deliberately weak: **any** HTTP
