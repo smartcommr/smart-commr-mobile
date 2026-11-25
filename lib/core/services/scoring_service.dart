@@ -46,6 +46,21 @@ const kSectors = <String>[
 /// from the dropdown by hand gets the published code.
 const kSectorAliases = <String, String>{'livelihoods': 'livelihood'};
 
+/// The `priority_sectors` code to **store** for a canonical sector — the inverse
+/// of [kSectorAliases].
+///
+/// A seeded MOB-10 item takes its sector from the assessment's ranking, which
+/// speaks the canonical vocabulary. Stored verbatim, `livelihood` is not a code
+/// in `priority_sectors`, and the server refuses the whole capture with
+/// UNKNOWN_OPTION_CODE (found on a handset, 2026-11-23). Scoring is unaffected:
+/// [canonicalSector] reads the published spelling back to the canonical one.
+String publishedSectorCode(String sector) {
+  for (final entry in kSectorAliases.entries) {
+    if (entry.value == sector) return entry.key;
+  }
+  return sector;
+}
+
 /// The canonical sector key for a captured sector code, or null.
 ///
 /// Null for anything that is not a sector — `others`, free text, a missing value

@@ -1,4 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:smart_commr/core/services/scoring_service.dart';
 import 'package:smart_commr/features/needs/domain/prioritization_ranking.dart';
 
 /// MOB-10's ranking rule, pinned against the backend's own tests
@@ -123,5 +124,24 @@ void main() {
 
   test('no needs ranks to nothing', () {
     expect(rankNeeds(const []), isEmpty);
+  });
+
+  // Regression (2026-11-23, Infinix X6837 against the local stack): a MOB-10
+  // seeded from an assessment stored the canonical `livelihood`, which is not a
+  // `priority_sectors` code, and the server rejected the whole capture.
+  group('publishedSectorCode', () {
+    test('maps the canonical livelihood to the published code', () {
+      expect(publishedSectorCode('livelihood'), 'livelihoods');
+    });
+    test('leaves sectors whose codes already match alone', () {
+      for (final s in ['health', 'wash', 'education', 'protection']) {
+        expect(publishedSectorCode(s), s);
+      }
+    });
+    test('round-trips through canonicalSector', () {
+      for (final s in kSectors) {
+        expect(canonicalSector(publishedSectorCode(s)), s);
+      }
+    });
   });
 }

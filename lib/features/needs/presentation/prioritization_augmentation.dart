@@ -1,5 +1,6 @@
 import 'package:flutter/widgets.dart';
 
+import '../../../core/services/scoring_service.dart' show publishedSectorCode;
 import '../../capture/domain/form_schema_doc.dart';
 import '../../capture/presentation/capture_augmentation.dart';
 import '../../capture/presentation/form_session.dart';
@@ -70,7 +71,9 @@ class PrioritizationAugmentation extends CaptureAugmentation {
 
     session.payload[itemsProperty] = [
       for (final (sector, need) in seeded)
-        <String, dynamic>{needProperty: need, sectorProperty: sector},
+        // The published option code, not the canonical sector: `livelihood`
+        // is not in `priority_sectors` and the server rejects the capture.
+        <String, dynamic>{needProperty: need, sectorProperty: publishedSectorCode(sector)},
     ];
     session.persist();
   }
