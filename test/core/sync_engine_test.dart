@@ -52,6 +52,13 @@ void main() {
       'scoring_weights': <Map<String, dynamic>>[],
       'next_cursor': null,
     });
+    http.ok('GET /api/v1/sync/settlements', {
+      'items': <Map<String, dynamic>>[],
+      'tombstones': <Map<String, dynamic>>[],
+      'next_cursor': 'c',
+      'complete': true,
+      'reset': false,
+    });
     http.ok('GET /api/v1/projects/', <Map<String, dynamic>>[]);
     http.ok('GET /api/v1/sync/inbox', {
       'outcomes': <Map<String, dynamic>>[],
@@ -68,6 +75,13 @@ void main() {
       'tombstones': <Map<String, dynamic>>[],
       'scoring_weights': <Map<String, dynamic>>[],
       'next_cursor': null,
+    });
+    http.ok('GET /api/v1/sync/settlements', {
+      'items': <Map<String, dynamic>>[],
+      'tombstones': <Map<String, dynamic>>[],
+      'next_cursor': 'c',
+      'complete': true,
+      'reset': false,
     });
     http.ok('GET /api/v1/projects/', <Map<String, dynamic>>[]);
     http.ok('GET /api/v1/sync/inbox', {
@@ -526,6 +540,11 @@ void main() {
           cursor: const Value('inbox-9'),
           updatedAt: Value(DateTime.now()),
         ));
+    await db.into(db.syncCursors).insertOnConflictUpdate(SyncCursorsCompanion(
+          stream: const Value('settlements'),
+          cursor: const Value('settle-9'),
+          updatedAt: Value(DateTime.now()),
+        ));
     http.ok('GET /api/v1/', null);
     scriptQuietPulls();
 
@@ -541,6 +560,12 @@ void main() {
     final inbox =
         http.seen.firstWhere((o) => o.path == '/api/v1/sync/inbox');
     expect(inbox.queryParameters.containsKey('cursor'), isFalse);
+
+    // Settlements too: with no cursor the server answers `reset`, and the
+    // device replaces what it holds (contract §7.19).
+    final settlements =
+        http.seen.firstWhere((o) => o.path == '/api/v1/sync/settlements');
+    expect(settlements.queryParameters.containsKey('cursor'), isFalse);
   });
 
   test('the media upload preference gates media and NEVER the forms', () async {

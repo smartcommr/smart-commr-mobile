@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'dart:typed_data';
 
 import 'package:dio/dio.dart';
-import 'package:drift/drift.dart' show Value;
+import 'package:drift/drift.dart' show OrderingTerm, Value;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:smart_commr/core/constants/submission_state.dart';
 import 'package:smart_commr/core/data/project_repository.dart';
@@ -665,6 +665,232 @@ void main() {
 
     final rows = await db.select(db.refSettlements).get();
     expect(rows.single.code, 'LOCAL-1');
+  });
+
+  group('settlements stream (contract §7.19)', () {
+    Map<String, dynamic> settlement(String id, String code, String ward) => {
+          'kind': 'settlement',
+          'id': id,
+          'code': code,
+          'name_en': 'Settlement $code',
+          'name_ha': null,
+          'active': true,
+          'ward': ward,
+        };
+
+    Future<void> seedWard() => db.into(db.refWards).insert(
+        RefWardsCompanion.insert(
+            id: const Value('w-uuid'),
+            code: 'W1',
+            lgaCode: 'L1',
+            name: 'Ward One'));
+
+    test('the reference pull asks for settlements on their own stream',
+        () async {
+      adapter.script('GET /api/v1/sync/reference', {
+        'items': <Map<String, dynamic>>[],
+        'tombstones': <Map<String, dynamic>>[],
+        'scoring_weights': <Map<String, dynamic>>[],
+        'next_cursor': 'ref-1',
+      });
+
+      await service.pullReference();
+
+      expect(adapter.seen.single.queryParameters['settlements'], 'paged');
+    });
+
+    test('drains every page, resolving each ward id to the code the mirror '
+        'is keyed by', () async {
+      await seedWard();
+      adapter.script('GET /api/v1/sync/settlements', {
+        'items': [settlement('s1', 'MLOS-1', 'w-uuid')],
+        'tombstones': <Map<String, dynamic>>[],
+        'next_cursor': 'set-1',
+        'complete': false,
+        'reset': true,
+      });
+      adapter.script('GET /api/v1/sync/settlements', {
+        'items': [settlement('s2', 'MLOS-2', 'w-uuid')],
+        'tombstones': <Map<String, dynamic>>[],
+        'next_cursor': 'set-2',
+        'complete': true,
+        'reset': false,
+      });
+
+      final report = await service.pullSettlements();
+
+      final rows = await (db.select(db.refSettlements)
+            ..orderBy([(t) => OrderingTerm(expression: t.code)]))
+          .get();
+      expect(rows.map((r) => r.code), ['MLOS-1', 'MLOS-2']);
+      expect(rows.every((r) => r.wardCode == 'W1'), isTrue);
+      expect(report.referenceItems, 2);
+      expect(adapter.seen.first.queryParameters.containsKey('cursor'), isFalse);
+      expect(adapter.seen.last.queryParameters['cursor'], 'set-1');
+      expect(await service.cursorFor(PullStream.settlements), 'set-2');
+    });
+
+    test('a reset page replaces server rows and keeps field-added ones',
+        () async {
+      await seedWard();
+      await db.into(db.refSettlements).insert(RefSettlementsCompanion.insert(
+            id: const Value('old'),
+            code: 'OUT-OF-SCOPE',
+            wardCode: 'W9',
+            name: 'Left over from the old scope',
+          ));
+      await db.into(db.refSettlements).insert(RefSettlementsCompanion.insert(
+            code: 'LOCAL-1',
+            wardCode: 'W1',
+            name: 'Sabon Gari (local)',
+            isLocalAddition: const Value(true),
+          ));
+      adapter.script('GET /api/v1/sync/settlements', {
+        'items': [settlement('s1', 'MLOS-1', 'w-uuid')],
+        'tombstones': <Map<String, dynamic>>[],
+        'next_cursor': 'set-1',
+        'complete': true,
+        'reset': true,
+      });
+
+      await service.pullSettlements();
+
+      final codes =
+          (await db.select(db.refSettlements).get()).map((r) => r.code).toSet();
+      expect(codes, {'MLOS-1', 'LOCAL-1'});
+    });
+
+    test('a delta page merges, and its tombstones drop rows by server id',
+        () async {
+      await seedWard();
+      await db.into(db.refSettlements).insert(RefSettlementsCompanion.insert(
+            id: const Value('s1'),
+            code: 'MLOS-1',
+            wardCode: 'W1',
+            name: 'Kept',
+          ));
+      await db.into(db.refSettlements).insert(RefSettlementsCompanion.insert(
+            id: const Value('s9'),
+            code: 'MLOS-9',
+            wardCode: 'W1',
+            name: 'Retired',
+          ));
+      await db.into(db.syncCursors).insert(SyncCursorsCompanion.insert(
+          stream: 'settlements', cursor: 'set-1', updatedAt: DateTime.now()));
+      adapter.script('GET /api/v1/sync/settlements', {
+        'items': [settlement('s2', 'MLOS-2', 'w-uuid')],
+        'tombstones': [
+          {'kind': 'settlement', 'id': 's9'},
+        ],
+        'next_cursor': 'set-2',
+        'complete': true,
+        'reset': false,
+      });
+
+      await service.pullSettlements();
+
+      final codes =
+          (await db.select(db.refSettlements).get()).map((r) => r.code).toSet();
+      expect(codes, {'MLOS-1', 'MLOS-2'});
+      expect(adapter.seen.single.queryParameters['cursor'], 'set-1');
+    });
+
+    test('a server without the stream (404) is not an error — it sent '
+        'settlements inline', () async {
+      adapter.scripts['GET /api/v1/sync/settlements'] = [
+        ResponseBody.fromString(
+          jsonEncode({
+            'status': false,
+            'message': 'Not found.',
+            'data': null,
+            'error_code': 'NOT_FOUND',
+          }),
+          404,
+          headers: {
+            'content-type': ['application/json']
+          },
+        ),
+      ];
+
+      final report = await service.pullSettlements();
+
+      expect(report.referenceItems, 0);
+      expect(await service.cursorFor(PullStream.settlements), isNull);
+    });
+
+    test('inline settlements from an older server still find their ward',
+        () async {
+      adapter.script('GET /api/v1/sync/reference', {
+        'items': [
+          {
+            'kind': 'ward',
+            'id': 'w-uuid',
+            'code': 'W1',
+            'name_en': 'Ward One',
+            'lga': null,
+          },
+          settlement('s1', 'MLOS-1', 'w-uuid'),
+        ],
+        'tombstones': <Map<String, dynamic>>[],
+        'scoring_weights': <Map<String, dynamic>>[],
+        'next_cursor': 'ref-1',
+      });
+
+      await service.pullReference();
+
+      final row = (await db.select(db.refSettlements).get()).single;
+      expect(row.wardCode, 'W1');
+    });
+  });
+
+  group('communities are paged (contract §7.19)', () {
+    Map<String, dynamic> community(String id) => {
+          'id': id,
+          'project': 'p1',
+          'ward': 'ward-uuid',
+          'settlement_name': 'Community $id',
+          'created_at': '2026-07-20T10:00:00Z',
+        };
+
+    setUp(() => db.into(db.refProjects).insert(RefProjectsCompanion.insert(
+        id: 'p1', name: 'Polio Outreach Kano')));
+
+    test('pages with limit/after until a short page', () async {
+      const size = PullService.communityPageSize;
+      adapter.scripts['GET /api/v1/projects/p1/communities'] = [
+        adapter.list([for (var i = 0; i < size; i++) community('c$i')]),
+        adapter.list([community('last')]),
+      ];
+
+      final report = await service.pullCommunities();
+
+      expect(report.communities, size + 1);
+      expect(await db.select(db.communities).get(), hasLength(size + 1));
+      expect(adapter.seen.first.queryParameters['limit'], '$size');
+      expect(adapter.seen.first.queryParameters.containsKey('after'), isFalse);
+      expect(adapter.seen.last.queryParameters['after'], 'c${size - 1}');
+    });
+
+    test('an older server that ignores paging is read once, not looped',
+        () async {
+      const size = PullService.communityPageSize;
+      final everything = [for (var i = 0; i < size; i++) community('c$i')];
+      // It answers every request with the whole list, `after` or not.
+      adapter.scripts['GET /api/v1/projects/p1/communities'] = [
+        adapter.list(everything),
+        adapter.list(everything),
+        adapter.list(everything),
+      ];
+
+      final report = await service.pullCommunities();
+
+      expect(report.communities, size);
+      expect(
+          adapter.seen
+              .where((o) => o.path == '/api/v1/projects/p1/communities')
+              .length,
+          2);
+    });
   });
 
   test('scoring weight-sets are cached for Phase 7 with their constants',

@@ -285,6 +285,7 @@ class SyncDetailsSheet extends StatelessWidget {
       switch (stream) {
         PullStream.schemas => l10n.syncStreamSchemas,
         PullStream.reference => l10n.syncStreamReference,
+        PullStream.settlements => l10n.syncStreamSettlements,
         PullStream.inbox => l10n.syncStreamInbox,
       };
 }

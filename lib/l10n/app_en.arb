@@ -524,6 +524,7 @@
   "syncDetailsTitle": "Sending and receiving",
   "syncStreamSchemas": "Form templates",
   "syncStreamReference": "Places and option lists",
+  "syncStreamSettlements": "Settlements",
   "syncStreamInbox": "Reviews and messages",
   "syncStreamNever": "Not received yet",
   "syncRefetch": "Get forms and lists again",

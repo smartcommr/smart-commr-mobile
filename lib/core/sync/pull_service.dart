@@ -10,6 +10,7 @@ import '../db/app_database.dart';
 import '../diagnostics/diag_log.dart';
 import '../media/media_vault.dart';
 import '../network/api_client.dart';
+import '../network/api_exception.dart';
 import 'sync_keys.dart';
 
 /// What one pull run brought down.
@@ -111,6 +112,7 @@ class PullService {
     var report = const PullReport();
     report = report.plus(PullReport(schemas: await pullSchemas()));
     report = report.plus(await pullReference());
+    report = report.plus(await pullSettlements());
     report = report.plus(await pullProjects());
     report = report.plus(await pullCommunities());
     report = report.plus(await pullInbox(drain: drainInbox));
@@ -149,6 +151,8 @@ class PullService {
   ///  * **schemas** — `insertAllOnConflictUpdate` keyed by code+version.
   ///  * **reference** — a pull with no cursor is a wholesale replace that
   ///    deliberately preserves settlements added in the field.
+  ///  * **settlements** — a pull with no cursor comes back `reset: true`, and
+  ///    that replace preserves field-added settlements the same way.
   ///  * **inbox** — every slot upserts. A review outcome re-applies state the
   ///    record already carries; the DIP schedule and the tracker rows are keyed
   ///    upserts, and [_applyTrackerRows] carries `pendingDeltaJson` and
@@ -158,6 +162,7 @@ class PullService {
   static const refreshableStreams = {
     PullStream.schemas,
     PullStream.reference,
+    PullStream.settlements,
     PullStream.inbox,
   };
 
@@ -253,8 +258,13 @@ class PullService {
   /// — option-item rows the seed installed before first contact.
   Future<PullReport> pullReference() async {
     final cursor = await cursorFor(PullStream.reference);
-    final data = await _get(PullStream.reference.path,
-        query: {if (cursor != null) 'cursor': cursor});
+    final data = await _get(PullStream.reference.path, query: {
+      if (cursor != null) 'cursor': cursor,
+      // Settlements come from their own paged stream ([pullSettlements]). A
+      // server older than contract §7.19 ignores this and still sends them
+      // inline, which the `settlement` branch below goes on applying.
+      'settlements': 'paged',
+    });
     final items =
         (data['items'] as List? ?? const []).cast<Map<String, dynamic>>();
     final tombstones =
@@ -298,12 +308,18 @@ class PullService {
       byKind.putIfAbsent(item['kind'] as String, () => []).add(item);
     }
     // Geo parents arrive as server ids; the mirrors are keyed by code, so each
-    // child's parent id is resolved against the same snapshot.
+    // child's parent id is resolved against the same snapshot — through an
+    // index. This was a linear scan per child, which is quadratic: 300k inline
+    // settlements against 4.8k wards is ~1.4 billion comparisons on a phone.
+    final codeById = <String, Map<String, String>>{};
     String? codeOf(String kind, dynamic id) {
-      for (final item in byKind[kind] ?? const <Map<String, dynamic>>[]) {
-        if (item['id'] == id) return item['code'] as String?;
-      }
-      return null;
+      if (id == null) return null;
+      final index = codeById.putIfAbsent(kind, () => {
+            for (final item in byKind[kind] ?? const <Map<String, dynamic>>[])
+              if (item['id'] != null && item['code'] is String)
+                item['id'].toString(): item['code'] as String,
+          });
+      return index[id.toString()];
     }
 
     await _db.transaction(() async {
@@ -406,6 +422,100 @@ class PullService {
     );
   }
 
+  /// Rows per `/sync/settlements` page. ~250 bytes each as JSON, so about half
+  /// a megabyte: one bearable round trip on 2G, one short SQLite transaction.
+  static const settlementPageSize = 2000;
+
+  /// Safety valve on the settlement paging loop — 1M rows at the page size,
+  /// several times the whole national list. Whatever is left (a server handing
+  /// back fresh cursors forever) arrives on the next run.
+  static const maxSettlementPages = 500;
+
+  /// `/sync/settlements` (contract §7.19) — the settlements in this worker's
+  /// scope, drained page by page.
+  ///
+  /// Each page is applied in the **same transaction** that saves its cursor, as
+  /// on every other stream: a killed process re-applies a page at worst, never
+  /// skips one. A page marked `reset` (first contact, or the server saw the
+  /// worker's scope change) clears the server's rows first. Settlements added in
+  /// the field are kept through that, as the reference snapshot always has.
+  ///
+  /// A server that predates §7.19 answers 404; it delivered settlements inline
+  /// on the reference stream already, so there is nothing to do.
+  Future<PullReport> pullSettlements() async {
+    var cursor = await cursorFor(PullStream.settlements);
+    // Wards are applied by [pullReference] before this runs, and the mirror is
+    // keyed by code while a settlement names its ward by server id.
+    final wardCodeById = {
+      for (final w in await _db.select(_db.refWards).get())
+        if (w.id != null) w.id!: w.code,
+    };
+    var applied = 0;
+    var dropped = 0;
+    for (var page = 0; page < maxSettlementPages; page++) {
+      final Map<String, dynamic> data;
+      try {
+        data = await _get(PullStream.settlements.path, query: {
+          if (cursor != null) 'cursor': cursor,
+          'limit': '$settlementPageSize',
+        });
+      } on ApiException catch (e) {
+        if (e.statusCode == 404) return PullReport(referenceItems: applied);
+        rethrow;
+      }
+      final items =
+          (data['items'] as List? ?? const []).cast<Map<String, dynamic>>();
+      final tombstones = (data['tombstones'] as List? ?? const [])
+          .cast<Map<String, dynamic>>();
+      final next = data['next_cursor'] as String?;
+      final reset = data['reset'] == true;
+
+      await _db.transaction(() async {
+        if (reset) {
+          await (_db.delete(_db.refSettlements)
+                ..where((t) => t.isLocalAddition.equals(false)))
+              .go();
+        }
+        if (items.isNotEmpty) {
+          await _db.batch((b) => b.insertAllOnConflictUpdate(
+                _db.refSettlements,
+                [
+                  for (final s in items)
+                    RefSettlementsCompanion.insert(
+                      id: Value(s['id']?.toString()),
+                      code: s['code'] as String,
+                      wardCode: wardCodeById[s['ward']?.toString()] ?? '',
+                      name: s['name_en'] as String,
+                      nameHa: Value(s['name_ha'] as String?),
+                    ),
+                ],
+              ));
+        }
+        final goneIds = [
+          for (final t in tombstones)
+            if (t['id'] != null) t['id'].toString(),
+        ];
+        if (goneIds.isNotEmpty) {
+          await (_db.delete(_db.refSettlements)
+                ..where((t) => t.id.isIn(goneIds)))
+              .go();
+        }
+        if (next != null) await _saveCursor(PullStream.settlements, next);
+      });
+      applied += items.length;
+      dropped += tombstones.length;
+
+      if (data['complete'] == true || next == null || next == cursor) break;
+      cursor = next;
+    }
+    await _diag.info(DiagEvent.pullStreamApplied, {
+      'stream': PullStream.settlements.name,
+      'items': applied,
+      'tombstones': dropped,
+    });
+    return PullReport(referenceItems: applied, tombstones: dropped);
+  }
+
   /// Adopts the `projects` key from a `/sync/reference` page, if it is there.
   ///
   /// Returns the number of assigned projects, or 0 when the key was absent —
@@ -414,9 +524,9 @@ class PullService {
   ///
   /// Pruning is deliberately asymmetric and the asymmetry is not an oversight:
   ///
-  /// * **Communities are pruned.** They arrive from a plain unpaged GET that
-  ///   re-fetches in full on every `pullAll`, so a row deleted here comes back
-  ///   the moment the assignment does.
+  /// * **Communities are pruned.** They are re-fetched in full on every
+  ///   `pullAll` (paged, but every page, every time), so a row deleted here
+  ///   comes back the moment the assignment does.
   /// * **DIP days and tracker rows are not, and must not be.** They arrive on
   ///   the inbox stream, `inbox` is deliberately absent from
   ///   [refreshableStreams], and the server sends deltas keyed on `updated_at`.
@@ -926,6 +1036,13 @@ class PullService {
   ///
   /// A project whose fetch fails is skipped, not fatal: sync must never strand
   /// a worker over reference data that capture can live without.
+  /// Communities per page of `/projects/{id}/communities` (contract §7.19);
+  /// the server caps a page at 1000.
+  static const communityPageSize = 500;
+
+  /// Safety valve on that loop: 100k communities a project.
+  static const maxCommunityPages = 200;
+
   Future<PullReport> pullCommunities() async {
     // Assigned projects only. This is the one place scoping is applied at fetch
     // time rather than at read time, and it is safe to do so precisely because
@@ -937,13 +1054,37 @@ class PullService {
     var applied = 0;
     for (final project in projects) {
       try {
-        final envelope = await _api
-            .getEnvelope('/api/v1/projects/${project.id}/communities');
-        final rows =
-            (envelope.data as List?)?.cast<Map<String, dynamic>>() ?? const [];
-        for (final row in rows) {
-          await _communities.upsertFromServer(row);
-          applied++;
+        // Keyset pages (contract §7.19): a project can hold thousands of
+        // imported communities, and one unbounded response per project per
+        // sync is the shape that just broke the settlement list. The body stays
+        // a bare list, so the end is a short page. An older server ignores the
+        // parameters and returns everything at once: either that is short of a
+        // page, or the repeat request brings back nothing new — `seen` stops it.
+        final seen = <String>{};
+        String? after;
+        for (var page = 0; page < maxCommunityPages; page++) {
+          final envelope = await _api.getEnvelope(
+            '/api/v1/projects/${project.id}/communities',
+            query: {
+              'limit': '$communityPageSize',
+              if (after != null) 'after': after,
+            },
+          );
+          final rows =
+              (envelope.data as List?)?.cast<Map<String, dynamic>>() ??
+                  const [];
+          var fresh = 0;
+          await _db.transaction(() async {
+            for (final row in rows) {
+              if (!seen.add(row['id']?.toString() ?? '')) continue;
+              await _communities.upsertFromServer(row);
+              fresh++;
+            }
+          });
+          applied += fresh;
+          if (rows.length < communityPageSize || fresh == 0) break;
+          after = rows.last['id']?.toString();
+          if (after == null) break;
         }
       } on Exception {
         await _diag.warn(DiagEvent.pullStreamFailed, {'stream': 'communities'});

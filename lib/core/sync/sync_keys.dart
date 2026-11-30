@@ -59,11 +59,16 @@ abstract final class SyncKeys {
   static const assignedProjectsSyncedAt = 'assigned_projects_synced_at';
 }
 
-/// The three cursored pull streams (sync-contract §3). Values are the stream
+/// The cursored pull streams (sync-contract §3, §7.19). Values are the stream
 /// path segment *and* the `sync_cursors.stream` primary key.
 enum PullStream {
   schemas,
   reference,
+
+  /// Settlements, paged on their own cursor (contract §7.19). They used to ride
+  /// inside `reference`, which stopped being possible once the eHA master list
+  /// put ~300k of them on the server: one snapshot was 78 MB and four minutes.
+  settlements,
   inbox;
 
   String get path => '/api/v1/sync/$name';

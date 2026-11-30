@@ -205,9 +205,10 @@ void main() {
     // Per-stream freshness is the supervisor's view, one tap down.
     expect(find.text(l10n.syncStreamSchemas), findsOneWidget);
     expect(find.text(l10n.syncStreamReference), findsOneWidget);
+    expect(find.text(l10n.syncStreamSettlements), findsOneWidget);
     expect(find.text(l10n.syncStreamInbox), findsOneWidget);
     // Never received is said plainly rather than shown as a blank.
-    expect(find.text(l10n.syncStreamNever), findsNWidgets(3));
+    expect(find.text(l10n.syncStreamNever), findsNWidgets(4));
     expect(find.text(l10n.syncNeverSent), findsOneWidget);
   });
 
@@ -224,7 +225,7 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text(l10n.syncWhenMinutes(5)), findsOneWidget);
-    expect(find.text(l10n.syncStreamNever), findsNWidgets(2));
+    expect(find.text(l10n.syncStreamNever), findsNWidgets(3));
   });
 
   testWidgets('the chip re-reads its counts when a run finishes',

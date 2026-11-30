@@ -88,7 +88,12 @@ class InitialSyncService {
 
   Future<void> pullSchemas() => _pull.pullSchemas();
 
-  Future<void> pullReference() => _pull.pullReference();
+  /// Settlements are part of "Places and option lists" to the worker, so they
+  /// drain inside this step rather than adding a fifth one to the gate.
+  Future<void> pullReference() async {
+    await _pull.pullReference();
+    await _pull.pullSettlements();
+  }
 
   Future<void> pullProjects() => _pull.pullProjects();
 
