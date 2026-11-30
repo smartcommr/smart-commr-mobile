@@ -77,5 +77,5 @@ abstract final class BuildConfig {
   /// counted. Android requires `versionCode` to rise with every release and
   /// never reuses one; deriving it means two releases can never collide, and a
   /// number read off a handset says which version it belongs to.
-  static const appVersion = '1.3.10+125';
+  static const appVersion = '1.3.11+126';
 }
